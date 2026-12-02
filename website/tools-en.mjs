@@ -55,11 +55,11 @@ export default {
   },
   'auto-run': {
     name: 'Auto Run', h1: 'Auto Run for DayZ',
-    title: 'DayZ Auto Run — How to start and stop running',
-    description: 'Assign a DayZ Companion Auto Run hotkey, start sustained movement and stop it again in-game.',
+    title: 'How to Enable Auto Run in DayZ on PC',
+    description: 'Keep moving without holding down movement keys. Choose between jogging and sprinting with the free DayZ Companion app.',
     intent: 'Set up, start and stop Auto Run in DayZ',
     card: 'Control sustained movement in-game.',
-    lead: "Use Auto Run to cover long distances.",
+    lead: "Cover long distances without holding down movement keys. Choose jogging or sprinting and your preferred activation method.",
     capabilities: [["Holds the movement input","Keep moving forward without holding the key down yourself."],["Stops automatically","Press W, A, S or D, open the Companion map or switch away from DayZ to stop Auto Run."],["Control your movement","Use your mouse to steer your character."]],
     guide: ["How to use Auto Run",[["Open Auto Run","Enable the module, choose jog or sprint and select a hotkey or W + double Shift as the activation method."],["Start the tool","With DayZ focused, press the assigned hotkey (release movement keys and Shift first), or hold W and tap Shift twice quickly. Release W and Shift after activation. Use the mouse to steer."],["Stop moving","Press W, A, S or D, open the Companion map or switch to another window. If you started Auto Run with a hotkey, press it again to stop."]]],
 
@@ -67,8 +67,8 @@ export default {
   },
   crosshair: {
     name: 'Crosshair', h1: 'On-screen crosshair for DayZ',
-    title: 'DayZ Crosshair — Set up the Companion overlay',
-    description: 'Choose and customise the DayZ Companion crosshair and check that the overlay is visible in windowed mode.',
+    title: 'DayZ Crosshair Overlay — Free Tool for PC',
+    description: 'Customize the shape, size, color and position of your on-screen marker with DayZ Companion.',
     intent: 'Configure a DayZ crosshair overlay and check visibility',
     card: 'Customise an on-screen marker.',
     lead: "Customise your own on-screen crosshair for DayZ. Choose a marker shape, colour and size that remain easy to see against the game background.",
@@ -91,11 +91,11 @@ export default {
   },
   'xam-map': {
     name: 'Interactive Maps', h1: 'Interactive maps for DayZ',
-    title: "DayZ interactive maps — Navigation in DayZ Companion",
-    description: "Open interactive DayZ world maps, choose a region, filter landmarks and manage Companion tools alongside the map.",
+    title: "XAM Map in DayZ Companion — In-Game Access",
+    description: "Open the original XAM website in the app's embedded browser. Choose your game world and access Companion tools alongside the map.",
     intent: "Interactive maps and navigation in DayZ",
     card: "Choose an interactive map of your game world.",
-    lead: "Open interactive maps of DayZ worlds, choose the region you need and navigate using available markers and landmarks.",
+    lead: "Access interactive maps by the XAM project through DayZ Companion's embedded browser. Original website: dayz.xam.nu.",
     capabilities: [["Map over the game","Open interactive maps in Companion’s embedded browser without switching away from the game."],["Third-party maps","Companion uses maps from the XAM project rather than its own. [Open the original site](xam)."],["Choose your world","Select Chernarus, Livonia, Sakhal or Nasdara to match your server."],["Tool controls","Manage Companion tools in the side panel next to the map."]],
     guide: ["How to open a map",[["Open the map","While playing, press the default M hotkey if you have not changed it."],["Choose a map","Select the world you are playing on."],["Adjust the display","Filter the markers and landmarks you need."]]],
 
