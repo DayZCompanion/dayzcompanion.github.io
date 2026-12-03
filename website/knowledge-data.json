@@ -1,0 +1,3562 @@
+{
+  "schemaVersion": 1,
+  "revision": 6.1,
+  "status": "draft",
+  "originalDayzCodes": 147,
+  "reviewDate": "2026-12-03",
+  "items": [
+    {
+      "id": "server-unreachable",
+      "cat": "connection",
+      "code": "0x00010001",
+      "symbol": "SERVER_UNREACHABLE",
+      "ru": [
+        "Не удаётся подключиться к серверу",
+        "Игра не смогла связаться с сервером. Он может быть выключен либо недоступен из вашей сети.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n4. Если ошибка на нескольких серверах, отправьте снимок ошибки в поддержку DayZ (ссылка ниже)."
+      ],
+      "en": [
+        "Server unreachable",
+        "The game could not reach the server. It may be offline or unreachable from your network.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n4. If several servers are affected, send a screenshot to DayZ support (link below)."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Очистка кеша DNS",
+            "Если адрес сервера не определяется, откройте Пуск, найдите «Командная строка» и запустите от имени администратора. Выполните ipconfig /flushdns. Затем повторите вход."
+          ],
+          "en": [
+            "Clear the DNS cache",
+            "If the server address cannot be resolved, open Command Prompt as administrator and run ipconfig /flushdns. Then retry."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1s3628v/i_cant_connect_to_any_community_server_with_mods/"
+            ],
+            [
+              "Microsoft · ipconfig",
+              "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+            ]
+          ]
+        },
+        {
+          "ru": [
+            "Проверка без VPN",
+            "Если VPN включён и отключение допустимо, временно выключите его, повторите подключение и сравните результат. Затем восстановите прежнюю настройку."
+          ],
+          "en": [
+            "Test without VPN",
+            "If a VPN is enabled and safe to disconnect, temporarily turn it off, retry and compare the result. Restore the previous setting afterward."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1s3628v/i_cant_connect_to_any_community_server_with_mods/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-00010002",
+      "cat": "connection",
+      "code": "0x00010002",
+      "symbol": "ALREADY_CONNECTING",
+      "ru": [
+        "Подключение уже выполняется",
+        "Предыдущая попытка входа ещё выполняется, поэтому игра не начинает новую.",
+        "1. Дождитесь окончания текущего подключения либо отмените его обычной кнопкой.\n2. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n3. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Connection already in progress",
+        "A previous join attempt is still running.",
+        "1. Wait for the connection to finish or cancel it normally.\n2. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n3. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00010003",
+      "cat": "connection",
+      "code": "0x00010003",
+      "symbol": "ERROR_MSG_SHOWED",
+      "ru": [
+        "Не закрыто сообщение об ошибке",
+        "Окно предыдущей ошибки мешает начать новое подключение.",
+        "1. Закройте окно предыдущей ошибки и запишите её текст.\n2. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Pending error dialog",
+        "A previous error dialog prevents a new connection.",
+        "1. Close the previous error dialog and note its message.\n2. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00010004",
+      "cat": "connection",
+      "code": "0x00010004",
+      "symbol": "INCORRECT_CLIENT_STATE",
+      "ru": [
+        "Клиент уже занят подключением",
+        "Игра сейчас не готова начать подключение.",
+        "1. Дождитесь окончания текущего подключения либо отмените его обычной кнопкой.\n2. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n3. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Client is in a connection state",
+        "The game is not currently ready to connect.",
+        "1. Wait for the connection to finish or cancel it normally.\n2. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n3. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00010005",
+      "cat": "connection",
+      "code": "0x00010005",
+      "symbol": "INVALID_SESSION",
+      "ru": [
+        "Недействительная сессия",
+        "Данные текущего подключения больше не действительны.",
+        "1. Дождитесь окончания текущего подключения либо отмените его обычной кнопкой.\n2. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n3. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Session is invalid",
+        "The current connection session is no longer valid.",
+        "1. Wait for the connection to finish or cancel it normally.\n2. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n3. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "version-mismatch",
+      "cat": "connection",
+      "code": "0x00010006",
+      "symbol": "VERSION_MISMATCH",
+      "ru": [
+        "Несовместимая версия игры",
+        "На вашем ПК и сервере установлены несовместимые версии DayZ.",
+        "1. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Бета-версии. Сверьте выбранную версию с требованиями сервера.\n3. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Incompatible game version",
+        "Your game and server run incompatible DayZ versions.",
+        "1. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n2. Steam Library → right-click DayZ → Properties → Betas. Check the selected branch against server requirements.\n3. Try another server. If it works, report the issue to the first server’s administrator.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00010007",
+      "cat": "connection",
+      "code": "0x00010007",
+      "symbol": "VERSION_MISMATCH_RB",
+      "ru": [
+        "Несовместимая версия (RB)",
+        "Проверка версии игры не прошла. По одному коду точную причину не определить.",
+        "1. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Бета-версии. Сверьте выбранную версию с требованиями сервера.\n3. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Version incompatibility (RB)",
+        "The version check failed. This code alone does not identify the exact cause.",
+        "1. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n2. Steam Library → right-click DayZ → Properties → Betas. Check the selected branch against server requirements.\n3. Try another server. If it works, report the issue to the first server’s administrator.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00010008",
+      "cat": "connection",
+      "code": "0x00010008",
+      "symbol": "VERSION_MISMATCH_AB",
+      "ru": [
+        "Несовместимая версия (AB)",
+        "Игра не прошла одну из проверок совместимости версии с сервером.",
+        "1. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Бета-версии. Сверьте выбранную версию с требованиями сервера.\n3. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Version incompatibility (AB)",
+        "The game failed a server version compatibility check.",
+        "1. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n2. Steam Library → right-click DayZ → Properties → Betas. Check the selected branch against server requirements.\n3. Try another server. If it works, report the issue to the first server’s administrator.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00010009",
+      "cat": "connection",
+      "code": "0x00010009",
+      "symbol": "DLC_CHECK_FAILED",
+      "ru": [
+        "Нет необходимого дополнения (DLC)",
+        "Сервер использует дополнение, которым ваш аккаунт не владеет или право доступа к которому не подтверждено.",
+        "1. Steam → Библиотека → правой кнопкой по DayZ → Свойства → DLC (дополнения). Проверьте наличие нужного дополнения.\n2. Если дополнения нет, выберите доступную карту."
+      ],
+      "en": [
+        "Required DLC not owned",
+        "The server uses an expansion your account does not own or whose entitlement could not be confirmed.",
+        "1. Steam Library → right-click DayZ → Properties → DLC. Check ownership of the required expansion.\n2. If you do not own it, choose an accessible map."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0001000a",
+      "cat": "connection",
+      "code": "0x0001000A",
+      "symbol": "EMPTY_PASSWORD",
+      "ru": [
+        "Пароль не введён",
+        "Сервер требует пароль, но вы оставили поле пустым.",
+        "1. Уточните пароль у администратора. Проверьте раскладку, регистр букв и лишние пробелы.\n2. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Password is empty",
+        "The server requires a password, but none was entered.",
+        "1. Confirm the password with the administrator. Check keyboard layout, letter case and extra spaces.\n2. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0001000b",
+      "cat": "connection",
+      "code": "0x0001000B",
+      "symbol": "PASSWORD",
+      "ru": [
+        "Сервер защищён паролем",
+        "Для входа сервер запрашивает пароль.",
+        "1. Уточните пароль у администратора. Проверьте раскладку, регистр букв и лишние пробелы.\n2. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Password required",
+        "The server requires a password before joining.",
+        "1. Confirm the password with the administrator. Check keyboard layout, letter case and extra spaces.\n2. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0001000c",
+      "cat": "connection",
+      "code": "0x0001000C",
+      "symbol": "BE_LICENCE",
+      "ru": [
+        "Не принято соглашение BattlEye",
+        "Для входа требуется принять условия BattlEye — системы защиты игры от читов.",
+        "1. Запустите DayZ через Steam. Прочитайте соглашение BattlEye и подтвердите его, если согласны.\n2. Найдите полный текст ошибки в FAQ BattlEye (ссылка ниже). При повторении обратитесь в поддержку."
+      ],
+      "en": [
+        "BattlEye agreement pending",
+        "Joining requires acceptance of BattlEye’s anti-cheat terms.",
+        "1. Start DayZ through Steam. Read and accept the BattlEye agreement if you agree.\n2. Find the full error in the BattlEye FAQ below. Contact support if it persists."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz",
+        "https://www.battleye.com/support/faq/"
+      ]
+    },
+    {
+      "id": "code-0001000d",
+      "cat": "connection",
+      "code": "0x0001000D",
+      "symbol": "ALREADY_ON_ANOTHER_SERVER",
+      "ru": [
+        "Аккаунт уже на другом сервере",
+        "Предыдущее подключение к другому серверу ещё не завершилось.",
+        "1. Дождитесь окончания текущего подключения либо отмените его обычной кнопкой.\n2. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n3. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Account connected elsewhere",
+        "A previous connection to another server has not ended.",
+        "1. Wait for the connection to finish or cancel it normally.\n2. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n3. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "timed-out",
+      "cat": "connection",
+      "code": "0x0001000E",
+      "symbol": "COMMUNICATION_TIMED_OUT",
+      "ru": [
+        "Истекло время подключения",
+        "Игра слишком долго ждала ответа при входе. Причина может быть в сети или сервере.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n4. Если ошибка на нескольких серверах, отправьте снимок ошибки в поддержку DayZ (ссылка ниже)."
+      ],
+      "en": [
+        "Connection timed out",
+        "The game waited too long for a response while joining. Network or server issues may be involved.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n4. If several servers are affected, send a screenshot to DayZ support (link below)."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0001000f",
+      "cat": "connection",
+      "code": "0x0001000F",
+      "symbol": "ALREADY_ON_SERVER",
+      "ru": [
+        "Игрок уже на этом сервере",
+        "Игра считает, что вы уже на этом сервере.",
+        "1. Дождитесь окончания текущего подключения либо отмените его обычной кнопкой.\n2. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n3. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Already in selected session",
+        "The game considers you already connected to this server.",
+        "1. Wait for the connection to finish or cancel it normally.\n2. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n3. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "wrong-password",
+      "cat": "connection",
+      "code": "0x00020001",
+      "symbol": "WRONG_PASSWORD",
+      "ru": [
+        "Неверный пароль сервера",
+        "Пароль не совпадает с тем, который установлен на сервере.",
+        "1. Уточните пароль у администратора. Проверьте раскладку, регистр букв и лишние пробелы.\n2. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Incorrect server password",
+        "The password does not match the server’s password.",
+        "1. Confirm the password with the administrator. Check keyboard layout, letter case and extra spaces.\n2. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00020002",
+      "cat": "connection",
+      "code": "0x00020002",
+      "symbol": "WRONG_VERSION",
+      "ru": [
+        "Сервер отклонил версию клиента",
+        "Сервер не принимает установленную у вас версию игры.",
+        "1. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Бета-версии. Сверьте выбранную версию с требованиями сервера.\n3. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Version rejected",
+        "The server rejects your installed game version.",
+        "1. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n2. Steam Library → right-click DayZ → Properties → Betas. Check the selected branch against server requirements.\n3. Try another server. If it works, report the issue to the first server’s administrator.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00020003",
+      "cat": "connection",
+      "code": "0x00020003",
+      "symbol": "CONNECT_ERROR",
+      "ru": [
+        "Ошибка установления соединения",
+        "Установить соединение не удалось. Код не уточняет конкретную причину.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n4. Если ошибка на нескольких серверах, отправьте снимок ошибки в поддержку DayZ (ссылка ниже)."
+      ],
+      "en": [
+        "Connection could not be established",
+        "The connection could not be established. The code does not specify why.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n4. If several servers are affected, send a screenshot to DayZ support (link below)."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "full-server",
+      "cat": "connection",
+      "code": "0x00020004",
+      "symbol": "SESSION_FULL",
+      "ru": [
+        "Сервер заполнен",
+        "Все места заняты. Обычно с вашим компьютером это не связано.",
+        "1. Дождитесь свободного места или выберите другой сервер. Проверять файлы игры не нужно."
+      ],
+      "en": [
+        "Server full",
+        "All player slots are occupied. This normally is not a PC problem.",
+        "1. Wait for a free slot or choose another server. No file repair is needed."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00020005",
+      "cat": "connection",
+      "code": "0x00020005",
+      "symbol": "FILE_PATCHING",
+      "ru": [
+        "Несовместимый режим filePatching",
+        "Настройки работы с изменёнными файлами не соответствуют требованиям сервера.",
+        "1. В лаунчере откройте «Параметры». Если добавляли -filePatching вручную, уберите только этот параметр для обычного сервера.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "File patching setting rejected",
+        "File-patching settings do not match server requirements.",
+        "1. Open launcher Parameters. If you manually added -filePatching, remove only that option for a normal server.\n2. Return to the server list and retry after a minute.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00020006",
+      "cat": "connection",
+      "code": "0x00020006",
+      "symbol": "ALREADY_CONNECTED",
+      "ru": [
+        "Клиент уже подключён",
+        "Игра считает, что соединение уже установлено.",
+        "1. Дождитесь окончания текущего подключения либо отмените его обычной кнопкой.\n2. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n3. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Existing connection",
+        "The game considers a connection already active.",
+        "1. Wait for the connection to finish or cancel it normally.\n2. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n3. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "host-address",
+      "cat": "connection",
+      "code": "0x00020007",
+      "symbol": "HOST_ADDRESS",
+      "ru": [
+        "Не удаётся определить адрес сервера",
+        "Игра не смогла определить адрес, по которому нужно подключиться.",
+        "1. Уточните адрес и игровой порт у администратора. Попробуйте найти сервер по названию в лаунчере.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi."
+      ],
+      "en": [
+        "Cannot resolve server address",
+        "The game could not resolve the server address.",
+        "1. Confirm the address and game port with the administrator. Try finding it by name in the launcher.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Очистка кеша DNS",
+            "Если адрес сервера не определяется, откройте Пуск, найдите «Командная строка» и запустите от имени администратора. Выполните ipconfig /flushdns. Затем повторите вход."
+          ],
+          "en": [
+            "Clear the DNS cache",
+            "If the server address cannot be resolved, open Command Prompt as administrator and run ipconfig /flushdns. Then retry."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1s3628v/i_cant_connect_to_any_community_server_with_mods/"
+            ],
+            [
+              "Microsoft · ipconfig",
+              "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-00020008",
+      "cat": "connection",
+      "code": "0x00020008",
+      "symbol": "NET_CHANNEL",
+      "ru": [
+        "Клиент не создал сетевой канал",
+        "На вашем ПК не удалось установить канал связи с сервером.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n4. Если ошибка на нескольких серверах, отправьте снимок ошибки в поддержку DayZ (ссылка ниже)."
+      ],
+      "en": [
+        "Client network channel creation failed",
+        "The game could not establish a network channel to the server.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n4. If several servers are affected, send a screenshot to DayZ support (link below)."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00020009",
+      "cat": "connection",
+      "code": "0x00020009",
+      "symbol": "CONNECT",
+      "ru": [
+        "Не удалось подключиться",
+        "Вход прервался на этапе соединения. Дополнительное сообщение может уточнить причину.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n4. Если ошибка на нескольких серверах, отправьте снимок ошибки в поддержку DayZ (ссылка ниже)."
+      ],
+      "en": [
+        "Join failed",
+        "Joining stopped during connection. The accompanying message may explain why.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n4. If several servers are affected, send a screenshot to DayZ support (link below)."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0002000a",
+      "cat": "connection",
+      "code": "0x0002000A",
+      "symbol": "REQUEST_PLAYER",
+      "ru": [
+        "Не удалось запросить игрока",
+        "Не удалось запросить сведения, необходимые для входа персонажа.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Player request failed",
+        "The information needed to join with your character could not be requested.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0002000b",
+      "cat": "connection",
+      "code": "0x0002000B",
+      "symbol": "CREATE_PLAYER",
+      "ru": [
+        "Не удалось создать игрока",
+        "Сервер не смог подготовить игрока к появлению в мире.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Player creation failed",
+        "The server could not prepare the player for entry into the world.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "timeout",
+      "cat": "connection",
+      "code": "0x0002000C",
+      "symbol": "TIMEOUT",
+      "ru": [
+        "Сервер не отвечает",
+        "Сервер не ответил за отведённое время.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n4. Если ошибка на нескольких серверах, отправьте снимок ошибки в поддержку DayZ (ссылка ниже)."
+      ],
+      "en": [
+        "Server response timed out",
+        "The server did not respond before the timeout.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n4. If several servers are affected, send a screenshot to DayZ support (link below)."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0002000d",
+      "cat": "connection",
+      "code": "0x0002000D",
+      "symbol": "UID",
+      "ru": [
+        "Сервер не нашёл UID игрока",
+        "Не найден уникальный номер игрока (UID), необходимый для входа.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Player UID lookup failed",
+        "The unique player identifier (UID) required for joining was not found.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0002000e",
+      "cat": "connection",
+      "code": "0x0002000E",
+      "symbol": "NET_CHANNEL_SERVER",
+      "ru": [
+        "Сервер не создал сетевой канал",
+        "На стороне сервера не удалось создать канал связи с вашей игрой.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Server network channel creation failed",
+        "The server could not create a network channel to your game.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0002000f",
+      "cat": "connection",
+      "code": "0x0002000F",
+      "symbol": "ACTIVATE",
+      "ru": [
+        "Не удалось активировать сессию",
+        "Соединение началось, но запустить игровую сессию не удалось.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Session activation failed",
+        "The connection began, but the game session could not be activated.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "server-locked",
+      "cat": "connection",
+      "code": "0x00020010",
+      "symbol": "SERVER_LOCKED",
+      "ru": [
+        "Сервер закрыт для подключения",
+        "Сервер временно не принимает игроков, например во время обслуживания.",
+        "1. Дождитесь открытия или перезапуска сервера.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого."
+      ],
+      "en": [
+        "Server locked",
+        "The server temporarily rejects joins, for example during maintenance.",
+        "1. Wait for the server to reopen or restart.\n2. Try another server. If it works, report the issue to the first server’s administrator."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "server-shutdown",
+      "cat": "connection",
+      "code": "0x00020011",
+      "symbol": "SERVER_SHUTDOWN",
+      "ru": [
+        "Сервер завершает работу",
+        "Сервер прекращает работу и больше не принимает подключения.",
+        "1. Дождитесь открытия или перезапуска сервера.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого."
+      ],
+      "en": [
+        "Server shutting down",
+        "The server is stopping and no longer accepts connections.",
+        "1. Wait for the server to reopen or restart.\n2. Try another server. If it works, report the issue to the first server’s administrator."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "older-client",
+      "cat": "connection",
+      "code": "0x00020012",
+      "symbol": "BUILD_SMALLER",
+      "ru": [
+        "Версия клиента старее сервера",
+        "Ваша сборка DayZ старее установленной на сервере.",
+        "1. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Бета-версии. Сверьте выбранную версию с требованиями сервера.\n3. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Client build is older than the server",
+        "Your DayZ build is older than the server build.",
+        "1. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n2. Steam Library → right-click DayZ → Properties → Betas. Check the selected branch against server requirements.\n3. Try another server. If it works, report the issue to the first server’s administrator.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "newer-build",
+      "cat": "connection",
+      "code": "0x00020013",
+      "symbol": "BUILD_GREATER",
+      "ru": [
+        "Сборка клиента новее сервера",
+        "Ваша сборка DayZ новее серверной. Возможно, сервер ещё не обновили.",
+        "1. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Уточните у администратора, обновлён ли сервер. Не меняйте версию игры наугад."
+      ],
+      "en": [
+        "Client build newer than server",
+        "Your DayZ build is newer than the server’s. It may not have been updated yet.",
+        "1. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Ask whether the server is updated. Do not change your game version at random."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "older-version",
+      "cat": "connection",
+      "code": "0x00020014",
+      "symbol": "VERSION_SMALLER",
+      "ru": [
+        "Версия клиента устарела",
+        "Версия установленной у вас игры отстаёт от серверной.",
+        "1. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Бета-версии. Сверьте выбранную версию с требованиями сервера.\n3. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Client version is older",
+        "Your game version is older than the server version.",
+        "1. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n2. Steam Library → right-click DayZ → Properties → Betas. Check the selected branch against server requirements.\n3. Try another server. If it works, report the issue to the first server’s administrator.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "newer-version",
+      "cat": "connection",
+      "code": "0x00020015",
+      "symbol": "VERSION_GREATER",
+      "ru": [
+        "Версия клиента новее сервера",
+        "На сервере установлена более старая версия DayZ, чем у вас.",
+        "1. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Уточните у администратора, обновлён ли сервер. Не меняйте версию игры наугад."
+      ],
+      "en": [
+        "Client version is newer",
+        "The server runs an older DayZ version than you do.",
+        "1. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Ask whether the server is updated. Do not change your game version at random."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "equal-mod",
+      "cat": "mods",
+      "code": "0x00020016",
+      "symbol": "EQUAL_MOD",
+      "ru": [
+        "Набор модов не совпадает",
+        "Включённые у вас моды не соответствуют списку, необходимому серверу.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Mod sets do not match",
+        "Your enabled mods do not match the server’s required list.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00020017",
+      "cat": "connection",
+      "code": "0x00020017",
+      "symbol": "CLIENT_DIAG",
+      "ru": [
+        "Клиент запущен в режиме Diag",
+        "Запущена специальная диагностическая сборка вместо обычной игры.",
+        "1. Запустите обычную DayZ из библиотеки Steam, а не специальный файл DayZDiag_x64.exe.\n2. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Client uses diagnostic executable",
+        "A special diagnostic build was launched instead of the normal game.",
+        "1. Launch normal DayZ from Steam Library, not DayZDiag_x64.exe.\n2. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00020018",
+      "cat": "connection",
+      "code": "0x00020018",
+      "symbol": "SERVER_DIAG",
+      "ru": [
+        "Сервер использует Diag",
+        "Сервер использует специальную сборку для диагностики или разработки.",
+        "1. Для обычной игры выберите другой сервер. Уточните назначение этого сервера у администратора."
+      ],
+      "en": [
+        "Server uses diagnostic executable",
+        "The server uses a special diagnostic or development build.",
+        "1. Choose a normal server for regular play. Ask the administrator about this server’s purpose."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00020019",
+      "cat": "connection",
+      "code": "0x00020019",
+      "symbol": "NO_DEVICE_ID",
+      "ru": [
+        "У клиента нет идентификатора устройства",
+        "Игра не получила необходимый для входа идентификатор устройства. Код не объясняет почему.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Device ID unavailable",
+        "The game could not obtain the device identifier required to join. The code does not say why.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00030001",
+      "cat": "connection",
+      "code": "0x00030001",
+      "symbol": "ALREADY_CONNECTING",
+      "ru": [
+        "Уже выполняется вход",
+        "Предыдущая попытка входа ещё не закончилась.",
+        "1. Дождитесь окончания текущего подключения либо отмените его обычной кнопкой.\n2. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n3. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Join already running",
+        "A previous join attempt is still running.",
+        "1. Wait for the connection to finish or cancel it normally.\n2. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n3. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00030002",
+      "cat": "connection",
+      "code": "0x00030002",
+      "symbol": "ALREADY_CONNECTING_THIS",
+      "ru": [
+        "Уже выполняется вход на этот сервер",
+        "Игра уже пытается войти именно на этот сервер.",
+        "1. Дождитесь окончания текущего подключения либо отмените его обычной кнопкой.\n2. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n3. Вернитесь в список серверов и повторите вход через минуту."
+      ],
+      "en": [
+        "Join to this server already running",
+        "The game is already trying to join this server.",
+        "1. Wait for the connection to finish or cancel it normally.\n2. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n3. Return to the server list and retry after a minute."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040001",
+      "cat": "kick",
+      "code": "0x00040001",
+      "symbol": "SERVER_EXIT",
+      "ru": [
+        "Сервер завершает работу",
+        "Связь прервана, потому что сервер завершает работу.",
+        "1. Дождитесь открытия или перезапуска сервера.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого."
+      ],
+      "en": [
+        "Server process exiting",
+        "The connection ended because the server is stopping.",
+        "1. Wait for the server to reopen or restart.\n2. Try another server. If it works, report the issue to the first server’s administrator."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040002",
+      "cat": "kick",
+      "code": "0x00040002",
+      "symbol": "KICK_ALL_ADMIN",
+      "ru": [
+        "Администратор отключил всех игроков",
+        "Администратор отключил всех игроков, возможно перед обслуживанием. Это не обязательно наказание.",
+        "1. Дождитесь открытия или перезапуска сервера.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого."
+      ],
+      "en": [
+        "All players removed by administrator",
+        "An administrator removed all players, possibly for maintenance. It is not necessarily punishment.",
+        "1. Wait for the server to reopen or restart.\n2. Try another server. If it works, report the issue to the first server’s administrator."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040003",
+      "cat": "kick",
+      "code": "0x00040003",
+      "symbol": "KICK_ALL_SERVER",
+      "ru": [
+        "Сервер отключил всех игроков",
+        "Сервер прекратил подключения всех игроков. Это не обязательно сбой вашего ПК.",
+        "1. Дождитесь открытия или перезапуска сервера.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого."
+      ],
+      "en": [
+        "Server removed all players",
+        "The server ended all player connections. It need not be a PC fault.",
+        "1. Wait for the server to reopen or restart.\n2. Try another server. If it works, report the issue to the first server’s administrator."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040004",
+      "cat": "kick",
+      "code": "0x00040004",
+      "symbol": "TIMEOUT",
+      "ru": [
+        "Потеря связи с игроком по тайм-ауту",
+        "Во время игры слишком долго не поступали сетевые ответы, и связь прервалась.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n4. Если ошибка на нескольких серверах, отправьте снимок ошибки в поддержку DayZ (ссылка ниже)."
+      ],
+      "en": [
+        "Player connection timeout",
+        "Network responses stopped arriving for too long, ending the connection.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n4. If several servers are affected, send a screenshot to DayZ support (link below)."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040005",
+      "cat": "kick",
+      "code": "0x00040005",
+      "symbol": "LOGOUT",
+      "ru": [
+        "Штатный выход игрока",
+        "Игровая сессия завершилась обычным выходом игрока.",
+        "1. Если вы вышли сами, ничего исправлять не нужно."
+      ],
+      "en": [
+        "Normal logout",
+        "The session ended through normal logout.",
+        "1. If you left intentionally, no repair is needed."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040006",
+      "cat": "kick",
+      "code": "0x00040006",
+      "symbol": "KICK",
+      "ru": [
+        "Отключение без уточнённой причины",
+        "Сервер отключил вас, но этот код не сообщает конкретную причину.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Unspecified kick",
+        "The server disconnected you without a specific reason in this code.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040007",
+      "cat": "kick",
+      "code": "0x00040007",
+      "symbol": "BAN",
+      "ru": [
+        "Игрок заблокирован",
+        "Доступ заблокирован. Причину и срок ограничения нужно уточнить у администрации.",
+        "1. Уточните причину ограничения и порядок обжалования у администратора или официальной поддержки."
+      ],
+      "en": [
+        "Player banned",
+        "Access is blocked. Ask the administrators for the reason and duration.",
+        "1. Ask the administrator or official support about the restriction and appeal procedure."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040008",
+      "cat": "kick",
+      "code": "0x00040008",
+      "symbol": "PING",
+      "ru": [
+        "Превышен лимит пинга",
+        "Время ответа сервера (пинг) превысило допустимый предел.",
+        "1. В списке серверов выберите сервер с меньшим пингом (число мс).\n2. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Latency limit exceeded",
+        "Server response time (ping) exceeded its allowed limit.",
+        "1. Choose a server with lower ping (ms) in the server list.\n2. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040009",
+      "cat": "kick",
+      "code": "0x00040009",
+      "symbol": "MODIFIED_DATA",
+      "ru": [
+        "Изменены или повреждены файлы",
+        "Сервер обнаружил изменённые данные или повреждённую установку игры. Это не обязательно означает намеренное изменение файлов.",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Modified or damaged game data",
+        "The server detected modified data or a damaged game installation. This does not necessarily mean intentional modification.",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-0004000a",
+      "cat": "kick",
+      "code": "0x0004000A",
+      "symbol": "UNSTABLE_NETWORK",
+      "ru": [
+        "Нестабильное подключение",
+        "Связь оказалась слишком нестабильной, чтобы продолжать игру.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n4. Если ошибка на нескольких серверах, отправьте снимок ошибки в поддержку DayZ (ссылка ниже)."
+      ],
+      "en": [
+        "Network instability",
+        "The connection was too unstable to continue playing.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n4. If several servers are affected, send a screenshot to DayZ support (link below)."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004000b",
+      "cat": "kick",
+      "code": "0x0004000B",
+      "symbol": "SERVER_SHUTDOWN",
+      "ru": [
+        "Сервер отключает игроков перед остановкой",
+        "Сервер отключает игроков перед остановкой или перезапуском.",
+        "1. Дождитесь открытия или перезапуска сервера.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого."
+      ],
+      "en": [
+        "Shutdown disconnect",
+        "The server disconnects players before shutdown or restart.",
+        "1. Wait for the server to reopen or restart.\n2. Try another server. If it works, report the issue to the first server’s administrator."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004000c",
+      "cat": "kick",
+      "code": "0x0004000C",
+      "symbol": "NOT_WHITELISTED",
+      "ru": [
+        "Игрок не в списке допуска",
+        "Сервер допускает только заранее одобренные аккаунты, а вашего в списке нет.",
+        "1. Уточните причину ограничения и порядок обжалования у администратора или официальной поддержки."
+      ],
+      "en": [
+        "Player absent from allowlist",
+        "The server allows only preapproved accounts, and yours is not listed.",
+        "1. Ask the administrator or official support about the restriction and appeal procedure."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004000d",
+      "cat": "kick",
+      "code": "0x0004000D",
+      "symbol": "NO_IDENTITY",
+      "ru": [
+        "Не получены данные идентификации",
+        "Сервер не получил данные, позволяющие распознать вашего игрока.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Identity data unavailable",
+        "The server did not receive the information needed to identify your player.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004000e",
+      "cat": "kick",
+      "code": "0x0004000E",
+      "symbol": "INVALID_UID",
+      "ru": [
+        "Недействительный UID",
+        "Сервер не распознал уникальный номер игрока (UID).",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Invalid player UID",
+        "The server did not recognize the unique player identifier (UID).",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004000f",
+      "cat": "kick",
+      "code": "0x0004000F",
+      "symbol": "BANK_COUNT",
+      "ru": [
+        "Изменилось число банков данных игры",
+        "Количество загруженных наборов игровых данных изменилось. Возможна проблема с файлами или модами.",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Game data bank count changed",
+        "The number of loaded game data sets changed. Files or mods may be involved.",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040010",
+      "cat": "kick",
+      "code": "0x00040010",
+      "symbol": "ADMIN_KICK",
+      "ru": [
+        "Администратор отключил игрока",
+        "Администратор отключил вас вручную. Это не обязательно бан.",
+        "1. Уточните причину ограничения и порядок обжалования у администратора или официальной поддержки."
+      ],
+      "en": [
+        "Administrator kick",
+        "An administrator manually disconnected you. It is not necessarily a ban.",
+        "1. Ask the administrator or official support about the restriction and appeal procedure."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040011",
+      "cat": "kick",
+      "code": "0x00040011",
+      "symbol": "INVALID_ID",
+      "ru": [
+        "Некорректный идентификатор игрока",
+        "Проверка номера, по которому сервер распознаёт игрока, не прошла.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Invalid player identifier",
+        "The server’s player identification check failed.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040012",
+      "cat": "kick",
+      "code": "0x00040012",
+      "symbol": "INPUT_HACK",
+      "ru": [
+        "Зафиксировано слишком много вводов",
+        "Сервер обнаружил чрезмерное количество действий ввода.",
+        "1. Выключите дополнительные программы автоматического ввода и уточните правила сервера.\n2. Сохраните полный текст ошибки или сделайте снимок (Win + Shift + S).\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Excessive input detected",
+        "The server detected excessive input actions.",
+        "1. Turn off additional automated input tools and check server rules.\n2. Save the full error message or capture a screenshot (Win + Shift + S).\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040013",
+      "cat": "kick",
+      "code": "0x00040013",
+      "symbol": "QUIT",
+      "ru": [
+        "Игра игрока была закрыта",
+        "Игра закрылась или была завершена, поэтому связь потеряна.",
+        "1. Если вы вышли сами, ничего исправлять не нужно.\n2. Если игра закрылась сама, сохраните текст ошибки и проверьте файлы через Steam. При повторении обратитесь в поддержку."
+      ],
+      "en": [
+        "Game was closed",
+        "The game closed or exited, ending the connection.",
+        "1. If you left intentionally, no repair is needed.\n2. If the game closed unexpectedly, save the error and verify game files. Contact support if it recurs."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040014",
+      "cat": "kick",
+      "code": "0x00040014",
+      "symbol": "LEAVE",
+      "ru": [
+        "Игрок нажал кнопку выхода",
+        "Подключение закончилось после выхода игрока.",
+        "1. Если вы вышли сами, ничего исправлять не нужно."
+      ],
+      "en": [
+        "Player chose to leave",
+        "The connection ended after the player chose to leave.",
+        "1. If you left intentionally, no repair is needed."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040030",
+      "cat": "server",
+      "code": "0x00040030",
+      "symbol": "LOGIN_MACHINE_ERROR",
+      "ru": [
+        "Общая ошибка входа персонажа",
+        "Один из этапов входа персонажа завершился ошибкой. Точную причину может показать журнал сервера.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Login state machine failure",
+        "A character login step failed. Server logs may identify the cause.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040031",
+      "cat": "server",
+      "code": "0x00040031",
+      "symbol": "PLAYER_STATE_TIMEOUT",
+      "ru": [
+        "Задержка на этапе загрузки персонажа",
+        "Сервер слишком долго готовил персонажа и прекратил ожидание.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Player login state timeout",
+        "The server took too long to prepare the character.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040032",
+      "cat": "server",
+      "code": "0x00040032",
+      "symbol": "IDENTITY_NOT_CREATED",
+      "ru": [
+        "Не создана идентификация игрока",
+        "Не удалось подготовить данные, по которым сервер распознаёт игрока.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Player identity creation incomplete",
+        "The server could not prepare player identity information.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040033",
+      "cat": "server",
+      "code": "0x00040033",
+      "symbol": "DUPLICATE_UID",
+      "ru": [
+        "Предыдущая сессия не завершена",
+        "Сервер ещё считает предыдущую сессию активной, поэтому повторный вход не проходит.",
+        "1. Выйдите из игры и немного подождите, чтобы сервер завершил прошлую сессию.\n2. Повторите вход. Если ошибка сохраняется, передайте код администратору сервера."
+      ],
+      "en": [
+        "Previous player session remains",
+        "The server still considers the previous session active, so another login cannot complete.",
+        "1. Exit the game and wait for the server to close the previous session.\n2. Retry joining. If the error remains, send the code to the server administrator."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040034",
+      "cat": "server",
+      "code": "0x00040034",
+      "symbol": "DB_PING_RESPONSE",
+      "ru": [
+        "Неожиданный ответ базы при проверке связи",
+        "Хранилище игровых данных ответило серверу не так, как ожидалось.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Unexpected database ping response",
+        "The game-data storage returned an unexpected response.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040035",
+      "cat": "server",
+      "code": "0x00040035",
+      "symbol": "DB_IDENTITY",
+      "ru": [
+        "Не найдена запись идентификации",
+        "Сервер не нашёл запись, необходимую для распознавания игрока.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Database identity missing",
+        "The server could not find the record needed to identify the player.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040036",
+      "cat": "server",
+      "code": "0x00040036",
+      "symbol": "DB_TIMEOUT",
+      "ru": [
+        "Истекло время ответа базы данных",
+        "Сервер слишком долго ждал ответа от хранилища персонажей.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Database response timeout",
+        "The server waited too long for its character storage.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040037",
+      "cat": "server",
+      "code": "0x00040037",
+      "symbol": "DB_BAD_VERSION",
+      "ru": [
+        "Неподдерживаемая версия данных персонажа",
+        "Версия сохранённых данных персонажа не поддерживается сервером.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Character data version unsupported",
+        "The saved character data version is not supported by the server.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040038",
+      "cat": "server",
+      "code": "0x00040038",
+      "symbol": "DB_ERROR",
+      "ru": [
+        "Ошибка базы данных",
+        "Произошёл сбой хранилища игровых данных. Обычно разбираться с ним должен администратор.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Database failure",
+        "The game-data storage failed. The administrator normally needs to investigate.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040039",
+      "cat": "server",
+      "code": "0x00040039",
+      "symbol": "DB_APP_ERROR",
+      "ru": [
+        "Внутренняя ошибка сервера",
+        "Сбой произошёл внутри серверного приложения при обработке входа.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Internal server failure",
+        "An internal server application failed during login processing.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004003a",
+      "cat": "server",
+      "code": "0x0004003A",
+      "symbol": "DB_APP_EXIT",
+      "ru": [
+        "Серверное приложение завершает работу",
+        "Серверное приложение завершает работу, поэтому загрузка игрока прервана.",
+        "1. Дождитесь открытия или перезапуска сервера.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого."
+      ],
+      "en": [
+        "Server application exiting",
+        "The server application is exiting, interrupting player loading.",
+        "1. Wait for the server to reopen or restart.\n2. Try another server. If it works, report the issue to the first server’s administrator."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004003b",
+      "cat": "server",
+      "code": "0x0004003B",
+      "symbol": "DB_BAD_DATA",
+      "ru": [
+        "Не прошла проверка данных персонажа",
+        "Сервер не смог принять или проверить полученные данные персонажа.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Character data validation failed",
+        "The server could not accept or validate the received character data.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004003c",
+      "cat": "server",
+      "code": "0x0004003C",
+      "symbol": "DB_GET_RESPONSE",
+      "ru": [
+        "Неожиданный ответ базы при чтении",
+        "При чтении данных персонажа сервер получил неожиданный ответ хранилища.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Unexpected database read response",
+        "The server received an unexpected response while reading character data.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004003d",
+      "cat": "server",
+      "code": "0x0004003D",
+      "symbol": "NO_PLAYER",
+      "ru": [
+        "Сервер не создал игрока",
+        "Сервер не смог создать игровое представление вашего персонажа.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Server-side player creation incomplete",
+        "The server could not create your in-game player.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004003e",
+      "cat": "server",
+      "code": "0x0004003E",
+      "symbol": "CREATE_NEW_CLIENT",
+      "ru": [
+        "Не создан клиент с новым персонажем",
+        "Не удалось подготовить подключение с новым персонажем.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "New character client creation failed",
+        "The server could not prepare the connection for a new character.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-0004003f",
+      "cat": "server",
+      "code": "0x0004003F",
+      "symbol": "CREATE_LOADED_CHAR",
+      "ru": [
+        "Не создан существующий персонаж",
+        "Не удалось создать персонажа из ранее сохранённых данных.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Existing character creation failed",
+        "The server could not create the character from saved data.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040040",
+      "cat": "server",
+      "code": "0x00040040",
+      "symbol": "LOAD_LOADED_CHAR",
+      "ru": [
+        "Не загружен существующий персонаж",
+        "Сервер не смог загрузить ранее сохранённого персонажа.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Existing character load failed",
+        "The server could not load the previously saved character.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040041",
+      "cat": "server",
+      "code": "0x00040041",
+      "symbol": "NO_NETWORK_INFO",
+      "ru": [
+        "Нет сетевых данных игрока",
+        "Для завершения входа не хватило сетевых сведений об игроке.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Player network information missing",
+        "Network information needed to complete login was missing.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040042",
+      "cat": "server",
+      "code": "0x00040042",
+      "symbol": "CREATE_READY_CLIENT",
+      "ru": [
+        "Не создан клиент с загруженным персонажем",
+        "Персонаж подготовлен, но завершить подключение игрока не удалось.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Loaded-character client creation failed",
+        "Character preparation finished, but the connection could not be completed.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040043",
+      "cat": "server",
+      "code": "0x00040043",
+      "symbol": "RECONNECT_INFO",
+      "ru": [
+        "Нет данных повторного входа",
+        "Серверу не хватило данных для восстановления прерванного подключения.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Reconnect information missing",
+        "The server lacked information needed to restore the connection.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040044",
+      "cat": "server",
+      "code": "0x00040044",
+      "symbol": "RECONNECT_IDENTITY",
+      "ru": [
+        "Нет идентификации для повторного входа",
+        "При повторном входе сервер не смог получить сведения об игроке.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Reconnect identity missing",
+        "Player identity information was missing during reconnect.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040045",
+      "cat": "server",
+      "code": "0x00040045",
+      "symbol": "RECONNECT_CHAR",
+      "ru": [
+        "Нет персонажа для повторного входа",
+        "При повторном входе сервер не нашёл нужного персонажа.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Reconnect character missing",
+        "The server could not locate the required character during reconnect.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040050",
+      "cat": "server",
+      "code": "0x00040050",
+      "symbol": "INIT_RESPAWN_IDENTITY",
+      "ru": [
+        "Нет идентификации при подготовке возрождения",
+        "При подготовке возрождения не удалось получить данные игрока.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Respawn setup identity missing",
+        "Player information was missing during respawn preparation.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040051",
+      "cat": "server",
+      "code": "0x00040051",
+      "symbol": "RESPAWN_IDENTITY",
+      "ru": [
+        "Нет идентификации при возрождении",
+        "При возрождении сервер не смог распознать игрока.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Respawn identity missing",
+        "The server could not identify the player during respawn.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040052",
+      "cat": "server",
+      "code": "0x00040052",
+      "symbol": "NEW_RESPAWN_NETWORK",
+      "ru": [
+        "Нет сетевых данных возрождения",
+        "Для подключения возрождённого персонажа не хватило сетевых данных.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Respawn network information missing",
+        "Network data required to connect the respawned character was missing.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040053",
+      "cat": "server",
+      "code": "0x00040053",
+      "symbol": "NEW_RESPAWN_IDENTITY",
+      "ru": [
+        "Нет новой идентификации при возрождении",
+        "Сервер не смог получить новые данные игрока после возрождения.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "New respawn identity missing",
+        "The server could not obtain the new player identity after respawn.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040054",
+      "cat": "server",
+      "code": "0x00040054",
+      "symbol": "NEW_RESPAWN_INFO",
+      "ru": [
+        "Нет информации о возрождении",
+        "Для завершения возрождения не хватило необходимых сведений.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Respawn information missing",
+        "Information needed to complete respawn was missing.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040055",
+      "cat": "server",
+      "code": "0x00040055",
+      "symbol": "RESPAWN_NEW_CLIENT",
+      "ru": [
+        "Не создан клиент с возрождённым персонажем",
+        "Не удалось завершить подключение с возрождённым персонажем.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Respawn client creation failed",
+        "The connection for the respawned character could not be completed.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040060",
+      "cat": "server",
+      "code": "0x00040060",
+      "symbol": "PLAYER_VERIFICATION",
+      "ru": [
+        "Общая ошибка проверки игрока",
+        "Серверная проверка сведений об игроке не завершилась успешно.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Player verification failure",
+        "The server’s player information check failed.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040061",
+      "cat": "server",
+      "code": "0x00040061",
+      "symbol": "NO_INFO",
+      "ru": [
+        "Нет информации об игроке",
+        "При проверке сервер не получил требуемую информацию об игроке.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Player information missing",
+        "Required player information was missing during validation.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040062",
+      "cat": "server",
+      "code": "0x00040062",
+      "symbol": "BROKEN_DATA",
+      "ru": [
+        "Повреждены проверяемые данные",
+        "Данные, проверяемые при входе, повреждены или не подходят для обработки.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Player verification data damaged",
+        "Data checked during login was damaged or invalid.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-00040070",
+      "cat": "mods",
+      "code": "0x00040070",
+      "symbol": "VERIFICATION_ERROR",
+      "ru": [
+        "Неуточнённая ошибка проверки",
+        "Редкая общая ошибка проверки игровых данных. По этому коду нельзя определить, какой файл или мод вызвал сбой.",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Unspecified verification failure",
+        "A rare generic verification failure. This code does not identify the file or mod responsible.",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040071",
+      "cat": "mods",
+      "code": "0x00040071",
+      "symbol": "VE_UNKNOWN",
+      "ru": [
+        "Неизвестный сбой проверки",
+        "Сервер столкнулся с неизвестным сбоем проверки файлов или данных.",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Unknown verification failure",
+        "The server encountered an unknown verification error.",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040072",
+      "cat": "mods",
+      "code": "0x00040072",
+      "symbol": "VE_DECOMPRESS",
+      "ru": [
+        "Повреждены данные, полученные сервером",
+        "Сервер не смог распаковать полученные данные. Код не уточняет, где они повредились.",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Received data cannot be decompressed",
+        "The server could not decompress received data. The code does not identify where corruption occurred.",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "missing-mod",
+      "cat": "mods",
+      "code": "0x00040073",
+      "symbol": "VE_MISSING_MOD",
+      "ru": [
+        "На клиенте отсутствует мод",
+        "На вашем ПК нет мода, обязательного для выбранного сервера.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Required mod missing",
+        "Your PC is missing a mod required by the selected server.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Восстановление конкретного мода",
+            "В лаунчере DayZ откройте «Моды», найдите мод из сообщения ошибки и его дополнительное меню. Если есть команда «Восстановить» (Repair), используйте её, дождитесь загрузки и повторите вход. Не удаляйте всю папку модов."
+          ],
+          "en": [
+            "Repair the affected mod",
+            "In the DayZ launcher, open Mods, find the named mod and its additional menu. If Repair is available, use it, wait for downloads and retry. Do not delete the entire mods folder."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1ohpr7e/client_has_a_pbo_which_is_not_part_of_the_server/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-00040074",
+      "cat": "mods",
+      "code": "0x00040074",
+      "symbol": "VE_EXTRA_MOD",
+      "ru": [
+        "У клиента лишний мод",
+        "У вас включён мод, которого сервер не ожидает.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Unexpected enabled mod",
+        "An enabled mod is not expected by the server.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Восстановление конкретного мода",
+            "В лаунчере DayZ откройте «Моды», найдите мод из сообщения ошибки и его дополнительное меню. Если есть команда «Восстановить» (Repair), используйте её, дождитесь загрузки и повторите вход. Не удаляйте всю папку модов."
+          ],
+          "en": [
+            "Repair the affected mod",
+            "In the DayZ launcher, open Mods, find the named mod and its additional menu. If Repair is available, use it, wait for downloads and retry. Do not delete the entire mods folder."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1ohpr7e/client_has_a_pbo_which_is_not_part_of_the_server/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-00040075",
+      "cat": "mods",
+      "code": "0x00040075",
+      "symbol": "VE_CLIENT_CORRUPT",
+      "ru": [
+        "Повреждена установка клиента",
+        "Проверка обнаружила проблему в установленной у вас игре.",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Client installation damaged",
+        "Verification found a problem with your game installation.",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040076",
+      "cat": "mods",
+      "code": "0x00040076",
+      "symbol": "VE_SERVER_CORRUPT",
+      "ru": [
+        "Повреждена установка сервера",
+        "Проверка обнаружила повреждение установки на самом сервере.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Server installation damaged",
+        "Verification found damage to the server installation.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040077",
+      "cat": "mods",
+      "code": "0x00040077",
+      "symbol": "VE_UNEXPECTED_MOD_PBO",
+      "ru": [
+        "Неожиданный PBO мода",
+        "Сервер обнаружил лишний архив .pbo — файл с данными игры или мода.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Unexpected mod PBO",
+        "The server detected an unexpected .pbo archive containing game or mod data.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Восстановление конкретного мода",
+            "В лаунчере DayZ откройте «Моды», найдите мод из сообщения ошибки и его дополнительное меню. Если есть команда «Восстановить» (Repair), используйте её, дождитесь загрузки и повторите вход. Не удаляйте всю папку модов."
+          ],
+          "en": [
+            "Repair the affected mod",
+            "In the DayZ launcher, open Mods, find the named mod and its additional menu. If Repair is available, use it, wait for downloads and retry. Do not delete the entire mods folder."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1ohpr7e/client_has_a_pbo_which_is_not_part_of_the_server/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-00040078",
+      "cat": "mods",
+      "code": "0x00040078",
+      "symbol": "VE_UM_ROGUE_PBO",
+      "ru": [
+        "Лишний PBO неизвестного происхождения",
+        "Обнаружен лишний файл .pbo, происхождение которого не удалось установить.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Unrecognized extra PBO",
+        "An extra .pbo file of unidentified origin was found.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040079",
+      "cat": "mods",
+      "code": "0x00040079",
+      "symbol": "VE_UM_CLIENT_UPDATED",
+      "ru": [
+        "Лишний PBO: вероятно мод клиента новее",
+        "Лишний файл может быть следствием того, что ваш мод обновился раньше серверного.",
+        "1. Запишите название мода или файла из ошибки.\n2. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n3. Уточните у администратора, обновлены ли моды сервера. Не скачивайте старые версии с неизвестных сайтов."
+      ],
+      "en": [
+        "Extra PBO possibly from newer client mod",
+        "An extra mod file may mean your mod updated before the server’s copy.",
+        "1. Record the mod or filename in the error.\n2. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n3. Ask if the server’s mods have been updated. Do not download old versions from unknown sites."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-0004007a",
+      "cat": "mods",
+      "code": "0x0004007A",
+      "symbol": "VE_UM_SERVER_UPDATED",
+      "ru": [
+        "Лишний PBO: вероятно мод сервера новее",
+        "Лишний файл может быть связан с различиями после обновления серверного мода.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Extra PBO possibly from newer server mod",
+        "An extra mod file may result from a server-side mod update mismatch.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-0004007b",
+      "cat": "mods",
+      "code": "0x0004007B",
+      "symbol": "VE_UNEXPECTED_SOURCE",
+      "ru": [
+        "Не определён источник лишнего PBO",
+        "Сервер не смог определить, откуда взялся лишний файл игры или мода.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Extra PBO origin unknown",
+        "The server could not identify the source of an extra game or mod file.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-0004007c",
+      "cat": "mods",
+      "code": "0x0004007C",
+      "symbol": "VE_PATCHED_PBO",
+      "ru": [
+        "У клиента изменённый PBO",
+        "Сервер обнаружил изменённый архив .pbo (файл игры или мода).",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Patched PBO detected",
+        "The server detected a patched .pbo archive (game or mod file).",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-0004007d",
+      "cat": "mods",
+      "code": "0x0004007D",
+      "symbol": "VE_INTEGRITY",
+      "ru": [
+        "Файл изменён или повреждён",
+        "Содержимое файла не соответствует тому, которое ожидает сервер.",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "File integrity failure",
+        "File contents do not match what the server expects.",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Восстановление конкретного мода",
+            "В лаунчере DayZ откройте «Моды», найдите мод из сообщения ошибки и его дополнительное меню. Если есть команда «Восстановить» (Repair), используйте её, дождитесь загрузки и повторите вход. Не удаляйте всю папку модов."
+          ],
+          "en": [
+            "Repair the affected mod",
+            "In the DayZ launcher, open Mods, find the named mod and its additional menu. If Repair is available, use it, wait for downloads and retry. Do not delete the entire mods folder."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1ohpr7e/client_has_a_pbo_which_is_not_part_of_the_server/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing-bisign",
+      "cat": "mods",
+      "code": "0x0004007E",
+      "symbol": "VE_MISSING_BISIGN",
+      "ru": [
+        "Отсутствует подпись файла мода",
+        "У файла .pbo отсутствует подпись .bisign, с помощью которой сервер проверяет его подлинность.",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Missing mod file signature",
+        "A .pbo archive lacks the .bisign signature used to verify it.",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Восстановление конкретного мода",
+            "В лаунчере DayZ откройте «Моды», найдите мод из сообщения ошибки и его дополнительное меню. Если есть команда «Восстановить» (Repair), используйте её, дождитесь загрузки и повторите вход. Не удаляйте всю папку модов."
+          ],
+          "en": [
+            "Repair the affected mod",
+            "In the DayZ launcher, open Mods, find the named mod and its additional menu. If Repair is available, use it, wait for downloads and retry. Do not delete the entire mods folder."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1ohpr7e/client_has_a_pbo_which_is_not_part_of_the_server/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-0004007f",
+      "cat": "mods",
+      "code": "0x0004007F",
+      "symbol": "VE_MISSING_PBO",
+      "ru": [
+        "Отсутствует PBO",
+        "Сервер ожидает архив .pbo с данными игры или мода, но не находит его у вас.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Required PBO missing",
+        "A .pbo archive containing required game or mod data is missing.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Восстановление конкретного мода",
+            "В лаунчере DayZ откройте «Моды», найдите мод из сообщения ошибки и его дополнительное меню. Если есть команда «Восстановить» (Repair), используйте её, дождитесь загрузки и повторите вход. Не удаляйте всю папку модов."
+          ],
+          "en": [
+            "Repair the affected mod",
+            "In the DayZ launcher, open Mods, find the named mod and its additional menu. If Repair is available, use it, wait for downloads and retry. Do not delete the entire mods folder."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1ohpr7e/client_has_a_pbo_which_is_not_part_of_the_server/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-00040080",
+      "cat": "mods",
+      "code": "0x00040080",
+      "symbol": "VE_M_ROGUE_PBO",
+      "ru": [
+        "Отсутствует PBO неизвестного происхождения",
+        "Не найден нужный файл .pbo, а его источник не определён.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Unrecognized missing PBO",
+        "A required .pbo archive is missing and its source is unidentified.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040081",
+      "cat": "mods",
+      "code": "0x00040081",
+      "symbol": "VE_M_CLIENT_UPDATED",
+      "ru": [
+        "Нет PBO: вероятно мод клиента новее",
+        "Недостающий файл может объясняться тем, что ваш мод новее серверного.",
+        "1. Запишите название мода или файла из ошибки.\n2. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n3. Уточните у администратора, обновлены ли моды сервера. Не скачивайте старые версии с неизвестных сайтов."
+      ],
+      "en": [
+        "Missing PBO possibly from newer client mod",
+        "A missing mod file may result from your mod being newer than the server’s.",
+        "1. Record the mod or filename in the error.\n2. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n3. Ask if the server’s mods have been updated. Do not download old versions from unknown sites."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040082",
+      "cat": "mods",
+      "code": "0x00040082",
+      "symbol": "VE_M_SERVER_UPDATED",
+      "ru": [
+        "Нет PBO: вероятно мод сервера новее",
+        "Недостающий файл может объясняться тем, что серверный мод обновился раньше вашего.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Missing PBO possibly from newer server mod",
+        "A missing mod file may result from the server’s mod updating before yours.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040083",
+      "cat": "mods",
+      "code": "0x00040083",
+      "symbol": "VE_M_SERVER_CORRUPT",
+      "ru": [
+        "Повреждены файлы сервера",
+        "Проверка указывает на повреждение файлов на стороне сервера.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Server files damaged",
+        "Verification indicates damaged files on the server.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040084",
+      "cat": "mods",
+      "code": "0x00040084",
+      "symbol": "VE_M_CLIENT_CORRUPT",
+      "ru": [
+        "Повреждены файлы клиента",
+        "Проверка указывает на повреждение файлов установленной у вас игры или мода.",
+        "1. Запишите название мода или файла из ошибки.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Client files damaged",
+        "Verification indicates damaged files in your game or mod installation.",
+        "1. Record the mod or filename in the error.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040085",
+      "cat": "mods",
+      "code": "0x00040085",
+      "symbol": "VE_M_UNEXPECTED_SOURCE",
+      "ru": [
+        "Неизвестен источник отсутствующего PBO",
+        "Не удалось определить источник файла, которого не хватает.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Missing PBO origin unknown",
+        "The source of a missing file could not be identified.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040090",
+      "cat": "mods",
+      "code": "0x00040090",
+      "symbol": "PBO_MISMATCH",
+      "ru": [
+        "Файлы PBO различаются",
+        "Архивы .pbo с данными игры или модов на ПК и сервере различаются.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Different PBO files",
+        "Game or mod .pbo archives differ between your PC and the server.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Восстановление конкретного мода",
+            "В лаунчере DayZ откройте «Моды», найдите мод из сообщения ошибки и его дополнительное меню. Если есть команда «Восстановить» (Repair), используйте её, дождитесь загрузки и повторите вход. Не удаляйте всю папку модов."
+          ],
+          "en": [
+            "Repair the affected mod",
+            "In the DayZ launcher, open Mods, find the named mod and its additional menu. If Repair is available, use it, wait for downloads and retry. Do not delete the entire mods folder."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1ohpr7e/client_has_a_pbo_which_is_not_part_of_the_server/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-00040091",
+      "cat": "mods",
+      "code": "0x00040091",
+      "symbol": "PBO_VERSION_MISMATCH",
+      "ru": [
+        "Различаются версии PBO",
+        "Версии конкретных файлов .pbo не совпадают, даже если сама игра обновлена.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Different PBO versions",
+        "Specific .pbo file versions differ even if the base game is updated.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Восстановление конкретного мода",
+            "В лаунчере DayZ откройте «Моды», найдите мод из сообщения ошибки и его дополнительное меню. Если есть команда «Восстановить» (Repair), используйте её, дождитесь загрузки и повторите вход. Не удаляйте всю папку модов."
+          ],
+          "en": [
+            "Repair the affected mod",
+            "In the DayZ launcher, open Mods, find the named mod and its additional menu. If Repair is available, use it, wait for downloads and retry. Do not delete the entire mods folder."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1ohpr7e/client_has_a_pbo_which_is_not_part_of_the_server/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-00040092",
+      "cat": "mods",
+      "code": "0x00040092",
+      "symbol": "PBO_CLIENT_UPDATED",
+      "ru": [
+        "PBO клиента новее",
+        "Файл игры или мода у вас новее, чем на сервере.",
+        "1. Запишите название мода или файла из ошибки.\n2. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n3. Уточните у администратора, обновлены ли моды сервера. Не скачивайте старые версии с неизвестных сайтов."
+      ],
+      "en": [
+        "Client PBO ahead",
+        "Your game or mod file is newer than the server’s.",
+        "1. Record the mod or filename in the error.\n2. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n3. Ask if the server’s mods have been updated. Do not download old versions from unknown sites."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "code-00040093",
+      "cat": "mods",
+      "code": "0x00040093",
+      "symbol": "PBO_SERVER_UPDATED",
+      "ru": [
+        "PBO сервера новее",
+        "Файл игры или мода на сервере новее вашего.",
+        "1. Запишите название мода или файла из ошибки.\n2. В официальном лаунчере выберите сервер. При запросе модов используйте предложенную настройку и загрузку обязательных модов.\n3. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n4. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Server PBO ahead",
+        "A game or mod file on the server is newer than yours.",
+        "1. Record the mod or filename in the error.\n2. Select the server in the official launcher. If prompted, use its required-mod setup and download option.\n3. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n4. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Восстановление конкретного мода",
+            "В лаунчере DayZ откройте «Моды», найдите мод из сообщения ошибки и его дополнительное меню. Если есть команда «Восстановить» (Repair), используйте её, дождитесь загрузки и повторите вход. Не удаляйте всю папку модов."
+          ],
+          "en": [
+            "Repair the affected mod",
+            "In the DayZ launcher, open Mods, find the named mod and its additional menu. If Repair is available, use it, wait for downloads and retry. Do not delete the entire mods folder."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1ohpr7e/client_has_a_pbo_which_is_not_part_of_the_server/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code-000400a0",
+      "cat": "auth",
+      "code": "0x000400A0",
+      "symbol": "AUTH_ERROR",
+      "ru": [
+        "Общая ошибка авторизации",
+        "Проверка права на вход в игру не прошла. Код не уточняет причину.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Authentication failure",
+        "The game access check failed. The code does not specify why.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400a1",
+      "cat": "auth",
+      "code": "0x000400A1",
+      "symbol": "AUTH_NO_USER",
+      "ru": [
+        "Сервер не нашёл пользователя",
+        "Сервер не смог найти пользователя при проверке доступа.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Server user lookup failed",
+        "The server could not locate the user during access verification.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400b0",
+      "cat": "auth",
+      "code": "0x000400B0",
+      "symbol": "AUTH_INVALID_STEAM_VALIDATE",
+      "ru": [
+        "Ошибка проверки Steam",
+        "Проверка данных входа через Steam завершилась общей ошибкой.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Steam validation failure",
+        "Steam login validation returned a general error.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400b1",
+      "cat": "auth",
+      "code": "0x000400B1",
+      "symbol": "AUTH_NO_SERVER",
+      "ru": [
+        "Сервер не инициализирован корректно",
+        "Сервер не готов корректно проверять доступ игроков.",
+        "1. Вернитесь в список серверов и повторите вход через минуту.\n2. Попробуйте другой сервер. Если он работает, сообщите о проблеме администратору первого.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "Server initialization incomplete",
+        "The server is not correctly initialized for player authentication.",
+        "1. Return to the server list and retry after a minute.\n2. Try another server. If it works, report the issue to the first server’s administrator.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400b2",
+      "cat": "auth",
+      "code": "0x000400B2",
+      "symbol": "AUTH_INVALID_TICKET",
+      "ru": [
+        "Недействительный билет авторизации",
+        "Steam отклонил временный цифровой пропуск для входа на сервер.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Invalid authentication ticket",
+        "Steam rejected the temporary authentication ticket for joining.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400b3",
+      "cat": "auth",
+      "code": "0x000400B3",
+      "symbol": "AUTH_DUPLICATE_REQUEST",
+      "ru": [
+        "Повторная отправка билета для SteamID",
+        "Для одного аккаунта отправлено повторное подтверждение входа.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Duplicate SteamID ticket request",
+        "A duplicate authentication request was sent for one Steam account.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400b4",
+      "cat": "auth",
+      "code": "0x000400B4",
+      "symbol": "AUTH_INVALID_VERSION",
+      "ru": [
+        "Несовместимая версия интерфейса билета",
+        "Версия механизма проверки цифрового пропуска оказалась несовместимой.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Ticket interface incompatible",
+        "The authentication ticket interface version is incompatible.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400b5",
+      "cat": "auth",
+      "code": "0x000400B5",
+      "symbol": "AUTH_GAME_MISMATCH",
+      "ru": [
+        "Билет относится к другой игре",
+        "Цифровой пропуск относится не к той игре, которую проверяет сервер.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Ticket for different game",
+        "The authentication ticket belongs to a different game.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400b6",
+      "cat": "auth",
+      "code": "0x000400B6",
+      "symbol": "AUTH_EXPIRED_TICKET",
+      "ru": [
+        "Срок действия билета истёк",
+        "Истёк срок действия временного подтверждения входа через Steam.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Expired authentication ticket",
+        "The temporary Steam authentication ticket expired.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c0",
+      "cat": "auth",
+      "code": "0x000400C0",
+      "symbol": "AUTH_INVALID_STEAM_ONVALIDATE",
+      "ru": [
+        "Ошибка ответа авторизации Steam",
+        "При обработке ответа Steam на проверку входа произошёл общий сбой.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Steam validation response failure",
+        "An unspecified error occurred while processing Steam validation.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c1",
+      "cat": "auth",
+      "code": "0x000400C1",
+      "symbol": "AUTH_USER_NOT_CONNECTED",
+      "ru": [
+        "Пользователь не подключён к Steam",
+        "Steam не подтвердил активное подключение пользователя к своему сервису.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Steam user offline",
+        "Steam did not confirm an active user connection.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c2",
+      "cat": "auth",
+      "code": "0x000400C2",
+      "symbol": "AUTH_LICENCE",
+      "ru": [
+        "Истёк срок лицензии",
+        "Steam не подтвердил действующее право аккаунта на игру.",
+        "1. Проверьте, что в Steam открыт аккаунт, на котором куплена DayZ.\n2. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "License expired",
+        "Steam did not confirm an active game license for the account.",
+        "1. Check that Steam is signed into the account that owns DayZ.\n2. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c3",
+      "cat": "auth",
+      "code": "0x000400C3",
+      "symbol": "AUTH_SERVICE_BAN",
+      "ru": [
+        "Блокировка VAC в игре",
+        "Steam сообщает о блокировке VAC для этой игры. Переустановка её не снимет.",
+        "1. Сохраните полный текст ошибки или сделайте снимок (Win + Shift + S).\n2. Проверьте сведения о блокировке в Steam и обращайтесь только в официальную поддержку. Не пытайтесь обходить бан.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "VAC ban for this game",
+        "Steam reports a VAC ban for this game. Reinstalling will not remove it.",
+        "1. Save the full error message or capture a screenshot (Win + Shift + S).\n2. Check ban information in Steam and contact official support only. Do not evade the ban.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c4",
+      "cat": "auth",
+      "code": "0x000400C4",
+      "symbol": "AUTH_LOGGED_IN_ELSEWHERE",
+      "ru": [
+        "Вход в аккаунт выполнен в другом месте",
+        "Подключение вытеснено другим входом в аккаунт Steam.",
+        "1. Проверьте, не используется ли аккаунт на другом устройстве. Если вход вам незнаком, обратитесь в поддержку Steam по безопасности аккаунта.\n2. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Account session displaced",
+        "The current connection was displaced by another Steam account login.",
+        "1. Check for another device using your account. If the login is unfamiliar, contact Steam account-security support.\n2. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c5",
+      "cat": "auth",
+      "code": "0x000400C5",
+      "symbol": "AUTH_TIMEOUT",
+      "ru": [
+        "VAC не завершил проверку пользователя",
+        "Античит Valve (VAC) не смог провести проверку пользователя. Этот код сам по себе не означает бан.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "VAC verification incomplete",
+        "Valve Anti-Cheat (VAC) could not perform its checks on the user. This code alone is not a ban.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c6",
+      "cat": "auth",
+      "code": "0x000400C6",
+      "symbol": "AUTH_CANCELED",
+      "ru": [
+        "Билет отозван выдавшей стороной",
+        "Временное подтверждение входа было отозвано.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Ticket canceled by issuer",
+        "The temporary authentication ticket was canceled by its issuer.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c7",
+      "cat": "auth",
+      "code": "0x000400C7",
+      "symbol": "AUTH_ALREADY_USED",
+      "ru": [
+        "Билет уже использован",
+        "Цифровой пропуск уже использован и не подходит для повторного входа.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Ticket already consumed",
+        "The authentication ticket was already used and cannot be reused.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c8",
+      "cat": "auth",
+      "code": "0x000400C8",
+      "symbol": "AUTH_TICKET_INVALID",
+      "ru": [
+        "Билет не соответствует активной сессии Steam",
+        "Подтверждение входа не соответствует активной сессии Steam.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Ticket not tied to active Steam session",
+        "The authentication ticket does not match the active Steam session.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400c9",
+      "cat": "auth",
+      "code": "0x000400C9",
+      "symbol": "AUTH_PUBLISHER_BAN",
+      "ru": [
+        "Блокировка издателем через API",
+        "Издатель игры сообщил о блокировке. Это не обычная проблема подключения.",
+        "1. Сохраните полный текст ошибки или сделайте снимок (Win + Shift + S).\n2. Проверьте сведения о блокировке в Steam и обращайтесь только в официальную поддержку. Не пытайтесь обходить бан.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Publisher-issued game ban",
+        "The game publisher reported a ban, not an ordinary connection failure.",
+        "1. Save the full error message or capture a screenshot (Win + Shift + S).\n2. Check ban information in Steam and contact official support only. Do not evade the ban.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400d0",
+      "cat": "auth",
+      "code": "0x000400D0",
+      "symbol": "AUTH_INVALID_BIOS_VALIDATE",
+      "ru": [
+        "Общая ошибка проверки BIOS",
+        "Общий сбой проверки доступа, обозначенный в коде как BIOS. Код не указывает на необходимость изменения настроек ПК.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "BIOS validation failure",
+        "A general access-validation error labeled BIOS. The code does not indicate a need to change PC firmware settings.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400d1",
+      "cat": "auth",
+      "code": "0x000400D1",
+      "symbol": "AUTH_BIOS_REQUEST_CREATE",
+      "ru": [
+        "Не создан запрос авторизации",
+        "Игра не смогла сформировать запрос на подтверждение доступа.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Authentication request creation failed",
+        "The game could not create an authentication request.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400d2",
+      "cat": "auth",
+      "code": "0x000400D2",
+      "symbol": "AUTH_BIOS_REQUEST_SEND",
+      "ru": [
+        "Не отправлен запрос авторизации",
+        "Запрос на проверку доступа не удалось отправить.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Authentication request transmission failed",
+        "The authentication request could not be sent.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400d3",
+      "cat": "auth",
+      "code": "0x000400D3",
+      "symbol": "AUTH_BIOS_REQUEST_WAIT",
+      "ru": [
+        "Не получен ответ авторизации",
+        "Игра не дождалась ответа службы проверки доступа.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Authentication response missing",
+        "The game did not receive an authentication response in time.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400d4",
+      "cat": "auth",
+      "code": "0x000400D4",
+      "symbol": "AUTH_UNKNOWN_BIOS_VALIDATE",
+      "ru": [
+        "Неизвестная ошибка проверки BIOS",
+        "Неизвестный сбой проверки доступа, обозначенный как BIOS. Точная причина не указана.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Unknown BIOS validation failure",
+        "An unknown BIOS-labeled access validation error. No specific cause is given.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400e0",
+      "cat": "auth",
+      "code": "0x000400E0",
+      "symbol": "AUTH_INVALID_BIOS_ONVALIDATE",
+      "ru": [
+        "Ошибка обработки ответа BIOS",
+        "Не удалось обработать ответ службы проверки доступа. Не меняйте настройки материнской платы из-за этого кода.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "BIOS response validation failure",
+        "The authentication response could not be processed. Do not change motherboard settings because of this code.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400e1",
+      "cat": "auth",
+      "code": "0x000400E1",
+      "symbol": "AUTH_BIOS_WRONG_RESPONSE",
+      "ru": [
+        "Некорректный ответ BIOS",
+        "Служба проверки доступа вернула ответ, который игра не смогла принять.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Unexpected BIOS response",
+        "The authentication service returned an unexpected response.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400e2",
+      "cat": "auth",
+      "code": "0x000400E2",
+      "symbol": "AUTH_UNKNOWN_BIOS_ONVALIDATE",
+      "ru": [
+        "Неизвестная ошибка ответа BIOS",
+        "Неизвестная ошибка при обработке ответа службы доступа.",
+        "1. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n2. Вернитесь в список серверов и повторите вход через минуту.\n3. Steam → Справка → Служба поддержки Steam. Выберите DayZ или раздел аккаунта."
+      ],
+      "en": [
+        "Unknown BIOS response failure",
+        "An unknown error occurred while processing the access-validation response.",
+        "1. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n2. Return to the server list and retry after a minute.\n3. Steam → Help → Steam Support. Choose DayZ or the account section."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "code-000400f0",
+      "cat": "battleye",
+      "code": "0x000400F0",
+      "symbol": "BATTLEYE",
+      "ru": [
+        "Отключение BattlEye или администратора",
+        "Вас отключила система BattlEye или администратор. Точная причина обычно указана в дополнительном сообщении.",
+        "1. Сохраните полный текст ошибки или сделайте снимок (Win + Shift + S).\n2. Найдите полный текст ошибки в FAQ BattlEye (ссылка ниже). При повторении обратитесь в поддержку.\n3. Передайте администратору код, полный текст ошибки и время сбоя."
+      ],
+      "en": [
+        "BattlEye or administrator kick",
+        "BattlEye or an administrator disconnected you. The accompanying message normally identifies the reason.",
+        "1. Save the full error message or capture a screenshot (Win + Shift + S).\n2. Find the full error in the BattlEye FAQ below. Contact support if it persists.\n3. Send the administrator the code, full error message and time."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AError_Codes",
+        "https://www.battleye.com/support/faq/"
+      ]
+    },
+    {
+      "id": "no-servers",
+      "cat": "connection",
+      "ru": [
+        "DayZ не видит серверы",
+        "Лаунчер не получает список доступных серверов или скрывает их фильтрами. Причина также может быть в сети или временном сбое сервиса.",
+        "1. Лаунчер DayZ → «Серверы»: очистите поиск и фильтры, проверьте официальные серверы и серверы сообщества.\n2. Перезапустите Steam и DayZ.\n3. Сравните список в лаунчере и игре. Если оба пусты, проверьте интернет и сообщения об обслуживании серверов.\n4. Если список не восстановился, обратитесь в поддержку DayZ со снимком экрана."
+      ],
+      "en": [
+        "DayZ servers not showing up",
+        "The launcher cannot retrieve the server list or filters it out. Networking or temporary service issues may also be involved.",
+        "1. DayZ launcher → Servers: clear search and filters; check Official and Community servers.\n2. Restart Steam and DayZ.\n3. Compare the launcher and in-game lists. If both are empty, check internet access and server maintenance announcements.\n4. If the list does not return, contact DayZ support with a screenshot."
+      ],
+      "sources": [
+        "https://www.bohemia.net/en/support/dayz"
+      ],
+      "community": [
+        {
+          "ru": [
+            "Уменьшение частоты поиска серверов",
+            "Steam → Настройки → В игре: найдите частоту запросов списка серверов. Запишите текущее значение и попробуйте 500–1000 в минуту, если параметр доступен. Перезапустите лаунчер. Если эффекта нет, верните прежнее значение."
+          ],
+          "en": [
+            "Reduce server browser request rate",
+            "Steam → Settings → In Game: find server browser pings per minute. Record the current setting and try 500–1000 if available. Restart the launcher; restore the previous value if it does not help."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1u2ygv6/dayz_launcher_problem/"
+            ],
+            [
+              "Steam · server browser",
+              "https://help.steampowered.com/en/faqs/view/43EF-92AB-E7FF-4762"
+            ]
+          ]
+        },
+        {
+          "ru": [
+            "Проверка без VPN",
+            "Если VPN включён и отключение допустимо, временно выключите его, повторите подключение и сравните результат. Затем восстановите прежнюю настройку."
+          ],
+          "en": [
+            "Test without VPN",
+            "If a VPN is enabled and safe to disconnect, temporarily turn it off, retry and compare the result. Restore the previous setting afterward."
+          ],
+          "sources": [
+            [
+              "Reddit · r/dayz",
+              "https://www.reddit.com/r/dayz/comments/1s3628v/i_cant_connect_to_any_community_server_with_mods/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-start",
+      "cat": "battleye",
+      "ru": [
+        "BattlEye: ошибка запуска службы",
+        "BattlEye не смог запустить службу защиты, необходимую для игры на защищённых серверах. Дополнительный номер ошибки поможет уточнить причину.",
+        "1. Сохраните полный текст ошибки или сделайте снимок (Win + Shift + S).\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. Найдите полный текст ошибки в FAQ BattlEye (ссылка ниже). При повторении обратитесь в поддержку."
+      ],
+      "en": [
+        "BattlEye service initialization failed",
+        "BattlEye could not start the protection service required for protected servers. The additional error number helps identify why.",
+        "1. Save the full error message or capture a screenshot (Win + Shift + S).\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Find the full error in the BattlEye FAQ below. Contact support if it persists."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "be-update",
+      "cat": "battleye",
+      "ru": [
+        "BattlEye: ошибка обновления",
+        "BattlEye не смог скачать или применить обновление перед запуском игры.",
+        "1. Проверьте интернет, остановите большие загрузки; по возможности используйте кабель вместо Wi-Fi.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. Запустите DayZ снова. Если обновление BattlEye не проходит, найдите точный текст ошибки в FAQ ниже."
+      ],
+      "en": [
+        "BattlEye update failed",
+        "BattlEye could not download or apply an update before launching.",
+        "1. Check your connection, pause large downloads and use Ethernet instead of Wi-Fi if possible.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Launch DayZ again. If BattlEye still fails to update, find the exact error in the FAQ below."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "launch",
+      "cat": "launch",
+      "ru": [
+        "DayZ не запускается через Steam",
+        "Игра закрывается до входа в мир. Причина может быть в файлах, драйверах, модах или Windows; важен полный текст сбоя.",
+        "1. Сохраните полный текст ошибки или сделайте снимок (Win + Shift + S).\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n3. Перезапустите ПК. Проверьте обновления Windows и драйвера видеокарты у производителя.\n4. Если ошибка на нескольких серверах, отправьте снимок ошибки в поддержку DayZ (ссылка ниже)."
+      ],
+      "en": [
+        "DayZ will not launch from Steam",
+        "The game exits before entering the world. Files, drivers, mods or Windows may be involved; the full error matters.",
+        "1. Save the full error message or capture a screenshot (Win + Shift + S).\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n3. Restart the PC. Check Windows and graphics driver updates from the manufacturer.\n4. If several servers are affected, send a screenshot to DayZ support (link below)."
+      ],
+      "sources": [
+        "https://help.steampowered.com/en/faqs/view/5814-D9A3-BE42-62DF",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "be-install",
+      "cat": "battleye",
+      "ru": [
+        "BattlEye: не удаётся установить службу",
+        "Не удалось установить службу BattlEye, необходимую для игры на защищённых серверах.",
+        "1. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры. Дождитесь окончания.\n2. Повторите обычный запуск DayZ из Steam. Подтвердите установку BattlEye, если запрос появился при этом запуске.\n3. Найдите полный текст ошибки в FAQ BattlEye (ссылка ниже). При повторении обратитесь в поддержку."
+      ],
+      "en": [
+        "BattlEye service installation failed",
+        "The BattlEye service required for protected servers could not be installed.",
+        "1. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files. Wait until complete.\n2. Launch DayZ normally from Steam again. Confirm BattlEye installation if prompted by the trusted launcher.\n3. Find the full error in the BattlEye FAQ below. Contact support if it persists."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "be-blocked",
+      "cat": "battleye",
+      "ru": [
+        "BattlEye заблокировал загрузку файла",
+        "BattlEye не разрешил игре загрузить указанный файл. Само уведомление не означает бан; важно, мешает ли оно запуску.",
+        "1. Запишите название мода или файла из ошибки.\n2. Если игра работает, ничего удалять не нужно. Если она закрывается, проверьте файлы Steam.\n3. Найдите полный текст ошибки в FAQ BattlEye (ссылка ниже). При повторении обратитесь в поддержку."
+      ],
+      "en": [
+        "BattlEye blocked loading of a file",
+        "BattlEye blocked the named file from loading. The notice alone is not a ban; check whether it prevents play.",
+        "1. Record the mod or filename in the error.\n2. If the game works, do not delete anything. If it closes, verify game files.\n3. Find the full error in the BattlEye FAQ below. Contact support if it persists."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "steam-update",
+      "cat": "launch",
+      "ru": [
+        "Steam не завершает обновление DayZ",
+        "Steam не может закончить загрузку или запись файлов обновления DayZ на диск.",
+        "1. Проводник → Этот компьютер: проверьте свободное место на диске с DayZ.\n2. Откройте «Загрузки» в Steam и дождитесь обновления DayZ и модов.\n3. Закройте игру. В Steam выберите Steam → «Выход», затем запустите Steam и DayZ снова.\n4. Если ошибка осталась, используйте инструкцию Steam по обновлениям ниже."
+      ],
+      "en": [
+        "Steam cannot finish updating DayZ",
+        "Steam cannot finish downloading or writing DayZ update files.",
+        "1. File Explorer → This PC: check free space on the DayZ drive.\n2. Open Downloads in Steam and wait for DayZ and mod updates to finish.\n3. Close the game. Select Steam → Exit, then reopen Steam and DayZ.\n4. If it persists, use the Steam update guide below."
+      ],
+      "sources": [
+        "https://help.steampowered.com/en/faqs/view/21F5-8D5D-0141-7A5E",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "exit-unusual",
+      "cat": "windows",
+      "ru": [
+        "Unusual process exit — игра неожиданно закрылась",
+        "Лаунчер сообщает, что DayZ завершилась неправильно. Код Windows может помочь найти причину, но не всегда указывает на конкретную неисправность.",
+        "1. Скопируйте текст сообщения сочетанием Ctrl + C. Найдите код в справочнике.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры.\n3. Если ошибка повторяется, сохраните полный текст и отправьте его в поддержку DayZ."
+      ],
+      "en": [
+        "Unusual process exit",
+        "The launcher detected an abnormal exit. The Windows code may help identify the issue, but does not always pinpoint a cause.",
+        "1. Copy the full dialog with Ctrl + C. Search this reference for its code.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files.\n3. If the error persists, save the full message and send it to DayZ support."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AUnusual_Process_Exit",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "win-access",
+      "cat": "windows",
+      "code": "0xC0000005",
+      "symbol": "STATUS_ACCESS_VIOLATION",
+      "ru": [
+        "Ошибка доступа к памяти",
+        "Игра попыталась обратиться к памяти, к которой у неё нет доступа. Это не означает автоматически неисправную оперативную память.",
+        "1. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры.\n2. Проверьте, происходит ли сбой также без модов на официальном сервере.\n3. Если ошибка повторяется, сохраните полный текст и отправьте его в поддержку DayZ."
+      ],
+      "en": [
+        "Access violation",
+        "The game tried to access memory it was not allowed to use. This does not automatically mean your RAM is defective.",
+        "1. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files.\n2. Check whether the crash also occurs without mods on an official server.\n3. If the error persists, save the full message and send it to DayZ support."
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55",
+        "https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/troubleshoot-application-service-crashing-behavior",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "win-heap",
+      "cat": "windows",
+      "code": "0xC0000374",
+      "symbol": "STATUS_HEAP_CORRUPTION",
+      "ru": [
+        "Повреждение данных в памяти",
+        "Windows обнаружила нарушение в области памяти, которую игра использует для временных данных. По коду нельзя определить виновный файл или компонент.",
+        "1. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры.\n2. Перезапустите ПК и проверьте игру без модов.\n3. Если ошибка повторяется, сохраните полный текст и отправьте его в поддержку DayZ."
+      ],
+      "en": [
+        "Heap corruption",
+        "Windows detected corruption in memory used by the program. The code does not identify the responsible file or component.",
+        "1. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files.\n2. Restart the PC and test without mods.\n3. If the error persists, save the full message and send it to DayZ support."
+      ],
+      "sources": [
+        "https://community.bistudio.com/wiki/DayZ%3AUnusual_Process_Exit",
+        "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "win-dll",
+      "cat": "windows",
+      "code": "0xC0000135",
+      "symbol": "STATUS_DLL_NOT_FOUND",
+      "ru": [
+        "Не найден необходимый компонент",
+        "Windows не нашла библиотеку, необходимую для запуска игры. Среди возможных причин — отсутствующие компоненты Visual C++.",
+        "1. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры.\n2. Завершите штатную установку компонентов Steam при первом запуске. Если сообщение называет отсутствующую библиотеку, сохраните её имя; не скачивайте отдельные DLL с неизвестных сайтов.\n3. Если ошибка повторяется, обратитесь в поддержку DayZ с полным сообщением."
+      ],
+      "en": [
+        "Required component missing",
+        "Windows could not find a required library. Missing Visual C++ runtime components are one possible cause.",
+        "1. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files.\n2. Complete the normal Steam prerequisite setup. Record the missing library name if shown; do not download individual DLLs from unknown sites.\n3. If it persists, contact DayZ support with the full error."
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55",
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "win-image",
+      "cat": "windows",
+      "code": "0xC000007B",
+      "symbol": "STATUS_INVALID_IMAGE_FORMAT",
+      "ru": [
+        "Неподходящий или повреждённый файл программы",
+        "Windows не смогла загрузить исполняемый файл или библиотеку: формат оказался несовместимым или файл повреждён.",
+        "1. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры.\n2. Проверьте обновления Windows и завершите штатную установку компонентов Steam.\n3. Если ошибка повторяется, сохраните полный текст и отправьте его в поддержку DayZ."
+      ],
+      "en": [
+        "Invalid program file format",
+        "Windows could not load an executable or library because its format was incompatible or damaged.",
+        "1. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files.\n2. Check Windows updates and finish Steam’s normal prerequisite setup.\n3. If the error persists, save the full message and send it to DayZ support."
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB",
+        "https://www.bohemia.net/en/support/dayz"
+      ]
+    },
+    {
+      "id": "be-starting",
+      "cat": "battleye",
+      "ru": [
+        "Starting BattlEye Service — запуск завис",
+        "Лаунчер ждёт запуска службы защиты, но служба не завершает запуск.",
+        "1. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры.\n2. Перезапустите ПК и запустите DayZ обычным способом.\n3. Если зависание повторяется, откройте FAQ BattlEye и раздел про запуск службы."
+      ],
+      "en": [
+        "Starting BattlEye Service — stuck",
+        "The launcher is waiting for the protection service to start.",
+        "1. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files.\n2. Restart the PC and launch DayZ normally.\n3. If it persists, consult the service startup section of the BattlEye FAQ."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "be-driver-1275",
+      "cat": "battleye",
+      "ru": [
+        "BattlEye: Driver Load Error (1275)",
+        "Windows блокирует драйвер BattlEye. FAQ описывает конфликт с аппаратной защитой стека ядра Windows 11, если именно она указана в уведомлении.",
+        "1. Запишите полный текст ошибки и название функции Windows из уведомления.\n2. Проверьте обновления Windows и DayZ, перезагрузите ПК.\n3. Если проблема осталась, обратитесь к FAQ и поддержке BattlEye. Отключение функции защиты снижает соответствующий уровень защиты; не меняйте её наугад."
+      ],
+      "en": [
+        "BattlEye: Driver Load Error (1275)",
+        "Windows blocks the BattlEye driver. Its FAQ describes a conflict with Windows 11 kernel-mode hardware-enforced stack protection when that feature is named in the notice.",
+        "1. Record the full error and security feature named in the notice.\n2. Check Windows and DayZ updates and restart the PC.\n3. If it persists, consult the BattlEye FAQ and support. Turning off a security feature removes that protection; do not change it at random."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/"
+      ]
+    },
+    {
+      "id": "be-driver-577",
+      "cat": "battleye",
+      "ru": [
+        "BattlEye: Driver Load Error (577)",
+        "Windows не смогла подтвердить подпись драйвера BattlEye. FAQ отдельно описывает проблему поддержки подписей SHA-2 в старых версиях Windows.",
+        "1. Проверьте обновления Windows и файлов игры.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры.\n3. Если ошибка осталась, сообщите BattlEye версию Windows и полный текст ошибки."
+      ],
+      "en": [
+        "BattlEye: Driver Load Error (577)",
+        "Windows could not validate the BattlEye driver signature. The FAQ specifically describes SHA-2 signing support on older Windows versions.",
+        "1. Check Windows and game updates.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files.\n3. If it persists, send BattlEye your Windows version and full error."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "be-not-responding",
+      "cat": "battleye",
+      "ru": [
+        "BattlEye: Client not responding",
+        "Античит не получил ответ от клиента. Возможно, связь с сервером прерывалась слишком долго.",
+        "1. Попробуйте другой сервер.\n2. Проверьте стабильность интернета; остановите крупные загрузки.\n3. Если ошибка возникает на всех серверах, обратитесь в поддержку BattlEye."
+      ],
+      "en": [
+        "BattlEye: Client not responding",
+        "The anti-cheat did not receive a client response. A prolonged connection interruption may be involved.",
+        "1. Try another server.\n2. Check connection stability and pause large downloads.\n3. If all servers are affected, contact BattlEye support."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/en/faqs/view/669A-2F68-D1D1-A5EC"
+      ]
+    },
+    {
+      "id": "be-bad-version",
+      "cat": "battleye",
+      "ru": [
+        "BattlEye: Bad Service Version",
+        "Служба античита устарела или работает неправильно.",
+        "1. Проверьте, не сообщает ли лаунчер об ошибке обновления BattlEye.\n2. Steam → Библиотека → правой кнопкой по DayZ → Свойства → Установленные файлы → Проверить целостность файлов игры.\n3. Закройте ненужные программы и повторите запуск. При повторении обратитесь в поддержку BattlEye."
+      ],
+      "en": [
+        "BattlEye: Bad Service Version",
+        "The anti-cheat service is outdated or malfunctioning.",
+        "1. Check the launcher for BattlEye update errors.\n2. Steam Library → right-click DayZ → Properties → Installed Files → Verify integrity of game files.\n3. Close unnecessary applications and retry. Contact BattlEye support if it persists."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    },
+    {
+      "id": "be-restart-request",
+      "cat": "battleye",
+      "ru": [
+        "BattlEye просит перезапустить игру",
+        "Защищённый сервер не принял подключение. Одна из описанных BattlEye причин — ранее отклонённая установка службы.",
+        "1. Закройте игру. Steam → Библиотека → правой кнопкой по DayZ → Управление → Просмотреть локальные файлы.\n2. Откройте папку BattlEye и запустите Install_BattlEye.bat из неё, если файл есть. Подтвердите штатный запрос установки.\n3. Запустите DayZ через Steam. Если установочного файла нет, проверьте целостность игры через Steam.\n4. Если запрос повторяется, обратитесь в поддержку BattlEye."
+      ],
+      "en": [
+        "BattlEye asks to restart the game",
+        "The protected server rejected the join. BattlEye identifies a previously declined service installation as one possible cause.",
+        "1. Close the game. In Steam Library, right-click DayZ → Manage → Browse local files.\n2. Open the BattlEye folder and run its Install_BattlEye.bat if present. Accept the normal installation prompt.\n3. Launch DayZ through Steam. If the installer is missing, verify the game files in Steam.\n4. If the request recurs, contact BattlEye support."
+      ],
+      "sources": [
+        "https://www.battleye.com/support/faq/",
+        "https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB"
+      ]
+    }
+  ],
+  "review": {
+    "codeReference": "Official Bohemia Wiki indexed tables (all 147 pairs), 2026-12-03",
+    "windowsReference": "Microsoft NTSTATUS and application crash guidance",
+    "communityReference": "Original Reddit threads reviewed; anecdotal suggestions, not verified fixes",
+    "limitations": [
+      "Direct Wiki requests were blocked; indexed official content was used.",
+      "Steam Support pages returned matching titles, but this reader did not expose their full text.",
+      "Individual fixes are not reproduced in-game."
+    ]
+  }
+}

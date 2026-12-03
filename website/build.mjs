@@ -6,13 +6,14 @@ import { fileURLToPath } from 'node:url';
 import { html, shell } from './components.mjs';
 import { archive, languages, links, localizedLinks, orderReleases, origin, pages, route, shots, tools } from './registry.mjs';
 import { render, socialDemoFor } from './templates.mjs';
+import { knowledgeCopy } from './knowledge.mjs';
 import ru from './ru.mjs';
 import en from './en.mjs';
 import toolsRu from './tools-ru.mjs';
 import toolsEn from './tools-en.mjs';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
-const locales = { ru: { ...ru, ...toolsRu }, en: { ...en, ...toolsEn } };
+const locales = { ru: { ...ru, ...toolsRu, knowledge:knowledgeCopy.ru }, en: { ...en, ...toolsEn, knowledge:knowledgeCopy.en } };
 const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
 const demo = await readJson(join(root, 'website/demos.json'));
 const files = new Map();
@@ -109,7 +110,7 @@ async function build() {
   const release = releases[0];
   validateCopy(locales.ru, locales.en, 'copy');
   assert.equal(tools.length, 9);
-  assert.equal(pages.length, 13);
+  assert.equal(pages.length, 14);
   assert.equal(new Set(pages.map(page => page.id)).size, pages.length);
   const cssVersion = await hash('assets/site.css');
   const jsVersion = await hash('assets/site.js');

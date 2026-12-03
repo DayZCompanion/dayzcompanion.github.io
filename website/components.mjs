@@ -165,14 +165,14 @@ export function shell({ lang, copy, page, release, content, anchors, cssVersion,
     '<div class="tool-pop-track">' + tools.map(tool =>
       '<a href="' + url(tool.id) + '"' + current(tool.id) + ' class="menu-tool-card">' +
       icon(tool.icon, '', true) + '<b>' + escape(copy[tool.id].name) + '</b></a>').join('\n') +
-    '</div></div></details>' + navLink('about') +
+    '</div></div></details>' + navLink('knowledge') + navLink('about') +
     link('cloudtips', lang === 'ru' ? 'Поддержать' : 'Support', 'nav-donate') + navLink('download') +
     '<span class="lang" role="group" aria-label="' + escape(ui.language) + '">' +
     language.join('<span aria-hidden="true">/</span>') + '</span></nav></div></header>\n' +
     '<main id="main" tabindex="-1">\n' + content + '\n</main>\n' +
     '<footer class="site-footer"><div class="wrap"><div class="footer-row"><div>' + wordmark + '<p class="caption">' +
     escape(ui.footerNote) + '</p></div><nav aria-label="' + escape(ui.footer) + '">' + link('home#tools', ui.tools) +
-    link('about', copy.about.name) + link('download', ui.download) + link('form', ui.feedback) +
+    link('knowledge', copy.knowledge.name) + link('about', copy.about.name) + link('download', ui.download) + link('form', ui.feedback) +
     link('cloudtips', lang === 'ru' ? 'Поддержать разработку' : 'Support development', 'footer-donate') +
     '</nav></div><div class="footer-meta"><span>&copy; 2026 DayZ Companion</span>' +
     '<div class="footer-legal">' + link('privacy', copy.privacy.name) + '</div>' +

@@ -314,3 +314,29 @@
     if (event.button === 1) track(event);
   });
 })();
+
+/* Progressive enhancement: all reference content is already in HTML. */
+(() => {
+  const root=document.querySelector('[data-knowledge]');
+  if(!root)return;
+  const input=root.querySelector('#kb-query'),clear=root.querySelector('#kb-clear'),count=root.querySelector('#kb-count'),empty=root.querySelector('#kb-empty');
+  const cards=[...root.querySelectorAll('.kb-entry')],filters=[...root.querySelectorAll('[data-kb-filter]')];
+  let cat='all';
+  function update(){
+    const q=input.value.trim().toLowerCase().replace(/^0x(?=[0-9a-f]{8}$)/,'');
+    let n=0;
+    for(const card of cards){const show=(cat==='all'||card.dataset.cat===cat)&&(!q||card.dataset.search.includes(q));card.hidden=!show;if(show)n++;}
+    for(const filter of filters)filter.setAttribute('aria-pressed',String(filter.dataset.kbFilter===cat));
+    count.textContent=count.dataset.prefix+n;empty.hidden=n!==0;
+  }
+  function revealHash(){
+    let key;try{key=decodeURIComponent(location.hash.slice(1)).toLowerCase()}catch{return;}
+    const card=cards.find(c=>c.id.toLowerCase()===key);if(!card)return;
+    cat='all';input.value='';update();card.open=true;requestAnimationFrame(()=>card.scrollIntoView({block:'start'}));
+  }
+  input.addEventListener('input',()=>{cat='all';update();});
+  clear.addEventListener('click',()=>{cat='all';input.value='';update();input.focus();});
+  for(const f of filters)f.addEventListener('click',()=>{cat=f.dataset.kbFilter;update();});
+  root.classList.add('kb-enhanced');for(const c of root.querySelectorAll('[data-kb-controls]'))c.hidden=false;
+  window.addEventListener('hashchange',revealHash);update();revealHash();
+})();

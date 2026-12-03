@@ -42,6 +42,7 @@ const tools = [
 export const pages = [
   { id: 'home', template: 'home', path: '/', art: 'home-valley.webp' },
   ...tools,
+  { id: 'knowledge', template: 'knowledge', path: '/knowledge/', art: 'home-valley.webp' },
   { id: 'download', template: 'download', path: '/download/', art: 'home-valley.webp' },
   { id: 'about', template: 'about', path: '/about/', art: 'hero.webp' },
   { id: 'privacy', template: 'privacy', path: '/privacy/', art: 'home-valley.webp' },

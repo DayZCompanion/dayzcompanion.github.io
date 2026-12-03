@@ -1,5 +1,6 @@
 import { asset, components, html, icon } from './components.mjs';
 import { pages, shots, tools } from './registry.mjs';
+import { renderKnowledge } from './knowledge.mjs';
 
 function home(ctx, c) {
   const { copy, lang, release } = ctx;
@@ -142,7 +143,7 @@ function privacy(ctx, c) {
       c.prose(paragraphs) + '</section>').join('\n') + '</div></section>';
 }
 
-const templates = { home, tool, download, about, privacy };
+const templates = { home, tool, download, about, privacy, knowledge:renderKnowledge };
 export function render(ctx) {
   return templates[ctx.page.template](ctx, components(ctx));
 }
