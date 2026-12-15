@@ -106,9 +106,10 @@ export default {
     updateSteps: [["Check for updates", "Open About and check for a new version."], ["Download the update", "Confirm the download."], ["Install the update", "Close DayZ and select Install update."], ["Done", "Wait for installation to finish. Do not reopen Companion manually."]],
     updateNote: "Version 1.7.1 adds a dedicated installation window. Older versions may not show one.",
     recoveryTitle: "Update not installed?",
-    recoveryNotes: ["If the old version opens again, leftover files from an earlier installation may be the cause. If your update worked, no extra action is needed.", "We are preparing 1.7.2 and a separate recovery package. Only users whose normal update fails will need it. Settings and history will be preserved.", "Version 1.7.2 is still being tested. The recovery download will appear here after release."],
-    recoveryHelpTitle: "What can I do now?",
-    recoveryHelp: "Download the current ZIP and extract it into a new folder. Fully exit the old app, including its icon near the clock, then open the new copy. Do not delete your settings folder. If you need help, use the [feedback form](form).",
+    recoveryNotes: ["Does the old version reopen after updating? Leftover files from older installations can cause this issue.", "Version 1.7.2 fixes this issue. If normal updates work, you do not need the recovery package."],
+    recoveryHelpTitle: "How do I recover the update?",
+    recoveryHelp: "Download and extract the package to a separate folder. Fully exit DayZ and Companion (including the system tray icon). Run DayZCompanionSetup.exe without administrator rights, choose Update existing installation and select your app. Confirm and wait for installation to finish. Settings and history are preserved. For help, use the [feedback form](form).",
+    recoveryButton: "Download recovery package",
     historyText: 'Expand any version to see what changed.',
     archive: 'Official GitHub releases', checksum: 'SHA-256 checksum',
     faq: [

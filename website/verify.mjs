@@ -67,6 +67,7 @@ const testRecord = {
   url: archive + '/tag/v' + hypothetical,
   zip: archive + '/download/v' + hypothetical + '/DayZCompanion-' + hypothetical + '-Windows.zip',
 };
+if (current.recovery) testRecord.recovery = { ...current.recovery, url: archive + '/download/v' + hypothetical + '/DayZCompanion-' + hypothetical + '-Update-Existing-STABLE.zip' };
 await writeFile(testReleases, JSON.stringify([testRecord, ...records]));
 const hash = text => createHash('sha256').update(text).digest('hex');
 const baseline = await Promise.all(allRoutes.map(({ url }) => content(url).then(hash)));
@@ -96,6 +97,11 @@ for (const lang of languages) {
     assert(!history.includes(release.url));
   }
   assert(!download.includes(current.zip));
+  if (current.recovery) {
+    assert(download.includes(testRecord.recovery.url));
+    assert(!download.includes(current.recovery.url));
+    assert(!home.includes(testRecord.recovery.url));
+  }
 }
 assert.equal(await readFile(join(root, 'website/releases.json'), 'utf8'), initial);
 assert.deepEqual(await Promise.all(allRoutes.map(({ url }) => content(url).then(hash))), baseline);

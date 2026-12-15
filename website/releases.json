@@ -1,5 +1,40 @@
 [
   {
+    "version": "1.7.2",
+    "channel": "STABLE",
+    "date": "2026-12-15",
+    "platform": "Windows x64",
+    "bytes": 319234474,
+    "zip": "https://github.com/Surik115/dayz-companion-releases/releases/download/v1.7.2/DayZCompanion-1.7.2-Windows.zip",
+    "url": "https://github.com/Surik115/dayz-companion-releases/releases/tag/v1.7.2",
+    "sha256": "e3ed30ba497ccabbf693d0455a0d97b1f6478b72329cde7e8124112cfff8367e",
+    "recovery": {
+      "url": "https://github.com/Surik115/dayz-companion-releases/releases/download/v1.7.2/DayZCompanion-1.7.2-Update-Existing-STABLE.zip",
+      "bytes": 370298279,
+      "sha256": "a0e45fc95c5a4dbe4f0d010cf0d0149a413fbe66ff432c0643a8c41761bf2c64"
+    },
+    "notes": {
+      "ru": "Исправление обновления программы и комплект восстановления.",
+      "en": "Update fix and recovery package."
+    },
+    "changes": {
+      "ru": [
+        "Исправлена ошибка, из-за которой после обновления могла снова открываться старая версия.",
+        "Добавлен обновлённый комплект восстановления для проблемных установок.",
+        "Установщик может предложить путь к программе по существующим ярлыкам.",
+        "Настройки, история, папка программы и ярлыки сохраняются.",
+        "Игровые инструменты и интерфейс 1.7.1 остались без изменений."
+      ],
+      "en": [
+        "Fixed an issue that could cause the old version to reopen after updating.",
+        "Updated recovery package for affected installations.",
+        "The installer can suggest the application path from existing shortcuts.",
+        "Settings, history, application folder and shortcuts are preserved.",
+        "The game tools and interface from 1.7.1 are unchanged."
+      ]
+    }
+  },
+  {
     "version": "1.7.1",
     "channel": "STABLE",
     "date": "2026-12-15",

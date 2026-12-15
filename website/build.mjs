@@ -43,6 +43,11 @@ function validateReleases(records) {
     assert(r.notes && languages.every(lang => typeof r.notes[lang] === 'string' && r.notes[lang].trim()),
       'Missing release notes: ' + r.version);
     if (r.sha256) assert(/^[\da-f]{64}$/i.test(r.sha256), 'Invalid SHA-256: ' + r.version);
+    if (r.recovery) {
+      assert(r.recovery.url === archive + '/download/v' + r.version + '/DayZCompanion-' + r.version + '-Update-Existing-STABLE.zip', 'Invalid recovery URL');
+      assert(Number.isSafeInteger(r.recovery.bytes) && r.recovery.bytes > 0, 'Invalid recovery size');
+      assert(/^[\da-f]{64}$/i.test(r.recovery.sha256), 'Invalid recovery checksum');
+    }
   }
   const current = records[0];
   assert(current && current.platform === 'Windows x64' && Number.isSafeInteger(current.bytes) && current.bytes > 0,
@@ -51,7 +56,7 @@ function validateReleases(records) {
     '/DayZCompanion-' + current.version + '-Windows.zip', 'Current STABLE needs the official full Windows ZIP');
 }
 
-async function validateOutput() {
+async function validateOutput(release) {
   const byRoute = new Map([...files].filter(([name]) => name.endsWith('index.html'))
     .map(([name, text]) => ['/' + name.slice(0, -'index.html'.length), text]));
   const localResources = new Set();
@@ -73,7 +78,13 @@ async function validateOutput() {
     const zips = [...text.matchAll(/<a [^>]*href="https:[^"]+\.zip"[^>]*>/gi)];
     const isDownload = /(?:^|\/)download\/$/.test(url);
     const isHome = url === '/' || url === '/en/';
-    assert.equal(zips.length, isDownload ? 1 : isHome ? 2 : 0, 'Unexpected number of ZIP links on ' + url);
+    const recoveryLinks = zips.filter(z => release.recovery && z[0].includes('href="' + release.recovery.url + '"'));
+    assert.equal(recoveryLinks.length, isDownload && release.recovery ? 1 : 0, 'Unexpected recovery link on ' + url);
+    assert.equal(zips.length, isDownload ? (release.recovery ? 2 : 1) : isHome ? 2 : 0, 'Unexpected number of ZIP links on ' + url);
+    if (recoveryLinks.length) {
+      assert(text.match(/<section id="update".*?<\/section>/s)[0].includes(recoveryLinks[0][0]), 'Recovery must be in update instructions');
+      assert(!recoveryLinks[0][0].includes('data-metrika-goal="download_click"'), 'Recovery must not inflate normal ZIP goal');
+    }
     if (isHome) {
       assert(zips.every(z => z[0].includes('data-metrika-goal="download_click"') && z[0].includes('data-release-version=')), 'Home ZIP links must retain analytics and version metadata');
       assert(text.match(/<section class="hero hero-art home-hero".*?<\/section>/s)[0].includes(zips[0][0]), 'First ZIP must be in the home hero');
@@ -142,7 +153,7 @@ async function build() {
     }
   }
 
-  await validateOutput();
+  await validateOutput(release);
   files.set('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     [...urls].map(url => '  <url><loc>' + html(origin + url) + '</loc></url>').join('\n') + '\n</urlset>\n');

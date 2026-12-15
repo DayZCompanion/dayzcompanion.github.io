@@ -20,6 +20,7 @@ export function components({ lang, copy, release }) {
     if (target.startsWith('#')) return target;
     if (target === 'release') return release.url;
     if (target === 'zip') return release.zip;
+    if (target === 'recovery') return release.recovery.url;
     if (Object.hasOwn(localizedLinks, target)) return localizedLinks[target][lang];
     if (Object.hasOwn(links, target)) return links[target];
     return url(...target.split('#'));
