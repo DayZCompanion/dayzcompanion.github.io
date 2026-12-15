@@ -92,7 +92,7 @@ async function validateOutput(release) {
     }
     if (isDownload) assert(text.match(/<article class="release-panel">.*?<\/article>/s)[0].includes(zips[0][0]),
       'ZIP must be in the STABLE card');
-    for (const match of text.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
+    for (const match of text.matchAll(/\s(?:href|src|poster)="([^"]+)"/g)) {
       const target = new URL(match[1], origin + url);
       assert.equal(target.protocol, 'https:', 'Invalid link on ' + url);
       if (target.origin !== origin) continue;

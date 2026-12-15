@@ -679,8 +679,8 @@ body.lightbox-open { overflow: hidden; }
   .release-entry .release-description { padding-inline: 16px; }
 }
 
-/* Keep historical gameplay separate from the current app interface. */
-.gameplay-archive { margin-top: 24px; padding: 16px 20px; background: var(--layer); border-radius: var(--radius); }
-.gameplay-archive > summary { cursor: pointer; font-weight: 650; }
-.gameplay-archive > p { color: var(--quiet); margin: 12px 0 18px; }
-@media (max-width: 620px) { .gameplay-archive { padding: 14px; } }
+/* A lightweight, native player beneath the existing screenshot carousel. */
+.demo-video { margin: 28px auto 0; max-width: 980px; padding: clamp(16px,2.5vw,28px); background: var(--layer); border-radius: var(--radius); }
+.demo-video h3 { margin: 0 0 8px; }
+.demo-video p { color: var(--quiet); margin: 0 0 16px; }
+.demo-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0d0f10; border-radius: 6px; }

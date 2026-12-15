@@ -12,7 +12,7 @@ const mime = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8', '.xml': 'application/xml; charset=utf-8',
   '.txt': 'text/plain; charset=utf-8', '.ico': 'image/x-icon', '.svg': 'image/svg+xml',
-  '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp',
+  '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.mp4': 'video/mp4',
 };
 
 const server = createServer(async (request, response) => {
@@ -47,6 +47,23 @@ const server = createServer(async (request, response) => {
   const extension = extname(file);
   if (extension === '.html') {
     data = Buffer.from(data.toString().replace(/<!-- production-metrika -->.*?<!-- \/production-metrika -->/gs, ''));
+  }
+  if (extension === '.mp4' && status === 200) {
+    response.setHeader('Accept-Ranges', 'bytes');
+    if (request.headers.range) {
+      const match = /^bytes=(\d*)-(\d*)$/.exec(request.headers.range);
+      const size = data.length;
+      const start = match?.[1] ? Number(match[1]) : match?.[2] ? Math.max(0, size - Number(match[2])) : NaN;
+      const end = match?.[1] && match[2] ? Math.min(size - 1, Number(match[2])) : size - 1;
+      if (!Number.isSafeInteger(start) || !Number.isSafeInteger(end) || start < 0 || start > end || start >= size) {
+        response.writeHead(416, { 'Content-Range': 'bytes */' + size }).end();
+        return;
+      }
+      response.writeHead(206, { 'Content-Type': 'video/mp4', 'Content-Range': 'bytes ' + start + '-' + end + '/' + size,
+        'Content-Length': end - start + 1 });
+      response.end(request.method === 'HEAD' ? undefined : data.subarray(start, end + 1));
+      return;
+    }
   }
   response.writeHead(status, {
     'Content-Type': mime[extension] ?? 'text/plain; charset=utf-8',

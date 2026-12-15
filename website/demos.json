@@ -518,5 +518,79 @@
       "width": 1240,
       "height": 760
     }
+  },
+  "videos": {
+    "magnifier": {
+      "file": "demo-magnifier-20261215-ru.mp4",
+      "poster": "demo-magnifier-20261215-poster.webp",
+      "language": "ru",
+      "width": 1920,
+      "height": 1080,
+      "duration": 23.0,
+      "bytes": 11905285,
+      "sha256": "11a509b6352114fea348170d1f226b464f4d8609fccfdb0b8eb40287f438d269",
+      "source": "DayZ-Companion_Optics_v06_BerryDeep_RU_2560x1440.mp4",
+      "sourceSha256": "898a299679dc1035916da8262a4c1673fbccb9d515e47badd340e47bd64f646b"
+    },
+    "earplugs": {
+      "file": "demo-earplugs-20261215-ru.mp4",
+      "poster": "demo-earplugs-20261215-poster.webp",
+      "language": "ru",
+      "width": 1920,
+      "height": 1080,
+      "duration": 23.0,
+      "bytes": 11426041,
+      "sha256": "8bd568521f9738a96c5e45bb36282a33615727bc502bfd862ad8a70abbf89ef8",
+      "source": "DayZ-Companion_Earplugs_Pilot_v03_ArctSound_RU_2560x1440.mp4",
+      "sourceSha256": "a459f551cfd4ca561aeff1b9f9d9fc68dc4b848bde9fff79cd3701809059d0ee"
+    },
+    "auto-run": {
+      "file": "demo-auto-run-20261215-ru.mp4",
+      "poster": "demo-auto-run-20261215-poster.webp",
+      "language": "ru",
+      "width": 1920,
+      "height": 1080,
+      "duration": 25.0,
+      "bytes": 13269277,
+      "sha256": "aa314635b1f028f26e1edcd0c8730b8d7cb905e5e1c05df2e65d7e44b9e0e547",
+      "source": "DayZ-Companion_Autorun_Pilot_v02_RU_2560x1440.mp4",
+      "sourceSha256": "c62e7918009e8555335ab804a450fce7bf97c3321668b36c667f0434cce6a0a1"
+    },
+    "gamma": {
+      "file": "demo-gamma-20261215-ru.mp4",
+      "poster": "demo-gamma-20261215-poster.webp",
+      "language": "ru",
+      "width": 1920,
+      "height": 1080,
+      "duration": 23.0,
+      "bytes": 12207068,
+      "sha256": "68fb5ca31d4a918b7297e0ab25dd8baf2710e245e8c976854877c837d0348e7d",
+      "source": "DayZ-Companion_Gamma_Pilot_v01_RU_2560x1440.mp4",
+      "sourceSha256": "ebf490613e2c4a22718e80adedc97bc7709a88c6273e4f27ca9bdc03ba5648db"
+    },
+    "crosshair": {
+      "file": "demo-crosshair-20261215-ru.mp4",
+      "poster": "demo-crosshair-20261215-poster.webp",
+      "language": "ru",
+      "width": 1920,
+      "height": 1080,
+      "duration": 29.0,
+      "bytes": 6522204,
+      "sha256": "48a7879cf80f23e7052071052cc7d40c1ffc96e70703c0d7f1379289cae96cf7",
+      "source": "DayZ-Companion_Crosshair_Pilot_v02_RU_1920x1080.mp4",
+      "sourceSha256": "48a7879cf80f23e7052071052cc7d40c1ffc96e70703c0d7f1379289cae96cf7"
+    },
+    "xam-map": {
+      "file": "demo-xam-map-20261215-ru.mp4",
+      "poster": "demo-xam-map-20261215-poster.webp",
+      "language": "ru",
+      "width": 1920,
+      "height": 1080,
+      "duration": 52.0,
+      "bytes": 29842153,
+      "sha256": "b4d5c1061519b9f21ed032f5b4a6f232c74f241de26ec2db69f66704a3b1b69b",
+      "source": "DayZ-Companion_XAM_Pilot_v05_RU_2560x1440.mp4",
+      "sourceSha256": "9e0ccf43187bbefa48699d841630fd690dd45d2bf7e00dd1f8a9edea600034c5"
+    }
   }
 }

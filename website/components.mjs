@@ -101,7 +101,7 @@ export function components({ lang, copy, release }) {
     return '<div class="gallery' + className + '" data-gallery>' + layout + '</div>';
   }
   function demoCarousel(items) {
-    const title = lang === 'ru' ? 'Снимки интерфейса' : 'Interface screenshots';
+    const title = lang === 'ru' ? 'Скриншоты программы и игры' : 'App and gameplay screenshots';
     const prev = lang === 'ru' ? 'Предыдущий снимок' : 'Previous screenshot';
     const next = lang === 'ru' ? 'Следующий снимок' : 'Next screenshot';
     const figures = items.map(({shot,label,caption}) => '<figure><a class="shot-btn" href="' + asset(shot.file) +
