@@ -110,7 +110,11 @@ function download(ctx, c) {
     '</div></article></div></section>',
     c.section('requirements', c.head(t.requirements) + c.features(t.facts), 'alt'),
     c.section('first', c.head(t.first) + c.features(t.steps, 'steps')),
-    c.section('update', c.head(t.update) + c.features(t.updateSteps, 'steps') + '<div class="update-note">' + c.p(t.updateNote) + '</div><div class="update-note">' + c.heading(3, t.recoveryTitle) + t.recoveryNotes.map(c.p).join('') + (release.recovery ? '<div class="actions">' + c.button('recovery', t.recoveryButton + ' · ' + Math.round(release.recovery.bytes / 1e6) + ' ' + ui.mb, 'secondary') + '</div>' : '') + '<details class="recovery-help"><summary>' + c.escape(t.recoveryHelpTitle) + '</summary>' + c.p(t.recoveryHelp) + '</details></div>', 'alt'),
+    c.section('update', c.head(t.update) + c.features(t.updateSteps, 'steps') +
+      '<article class="recovery-panel"><div class="recovery-copy">' + c.heading(3, t.recoveryTitle) +
+      t.recoveryNotes.map(c.p).join('') + '</div>' +
+      (release.recovery ? '<div class="recovery-action">' + c.button('recovery', t.recoveryButton + ' · ' + Math.round(release.recovery.bytes / 1e6) + ' ' + ui.mb, 'secondary') + '</div>' : '') +
+      '<details class="recovery-help"><summary>' + c.escape(t.recoveryHelpTitle) + '</summary>' + c.p(t.recoveryHelp) + '</details></article>', 'alt'),
     c.section('history', c.head(t.history, t.historyText) + releaseHistory + checksum +
       '<div class="actions archive-action">' + c.button('archive', t.archive, 'secondary') + '</div>'),
     c.faq(t.faq),

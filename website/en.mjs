@@ -104,7 +104,6 @@ export default {
     ],
     updateText: "In Companion, open About and select the update check button. If a new version is available, confirm the download and wait for it to finish. Close DayZ, then select Install update. Companion closes to install the new version. Do not turn off your computer or launch Companion again until installation finishes.",
     updateSteps: [["Check for updates", "Open About and check for a new version."], ["Download the update", "Confirm the download."], ["Install the update", "Close DayZ and select Install update."], ["Done", "Wait for installation to finish. Do not reopen Companion manually."]],
-    updateNote: "Version 1.7.1 adds a dedicated installation window. Older versions may not show one.",
     recoveryTitle: "Update not installed?",
     recoveryNotes: ["Does the old version reopen after updating? Leftover files from older installations can cause this issue.", "Version 1.7.2 fixes this issue. If normal updates work, you do not need the recovery package."],
     recoveryHelpTitle: "How do I recover the update?",
