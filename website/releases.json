@@ -9,8 +9,30 @@
     "url": "https://github.com/Surik115/dayz-companion-releases/releases/tag/v1.7.1",
     "sha256": "884b6e0cbe4c7bf2f059b0d77ac9e5bca6e7a9a96455bc275b85deaf6d011ed7",
     "notes": {
-      "ru": "Обновлён интерфейс Field Manual, отдельное окно установки с реальными этапами и результатом, панель радио на карте XAM, точная настройка прицела с шагом 0,1 пикселя, дополнительный режим автонаклонов и поддержка DayZ Experimental. Обновлены зависимости и усилена защита локальной диагностики и карты. Сохранены девять инструментов и стабильная логика захвата лупы.",
-      "en": "Updated Field Manual interface, dedicated installation window with real stages and results, XAM map radio panel, 0.1-pixel crosshair calibration, an additional auto-lean mode and DayZ Experimental support. Updated dependencies and hardened local diagnostics and map handling. All nine tools and the stable magnifier capture logic are retained."
+      "ru": "Больше удобства в игре и при настройке Companion.",
+      "en": "A more convenient experience in-game and when configuring Companion."
+    },
+    "changes": {
+      "ru": [
+        "Интерфейс — обновлены меню, кнопки и оформление инструментов.",
+        "Карта XAM — данные радио теперь видны рядом с картой. Последние три пары координат можно копировать.",
+        "Прицел — точная настройка положения с шагом 0,1 или 1 пиксель.",
+        "Автонаклоны — добавлен режим через игровые настройки управления.",
+        "Радио — обновлены отображение звуковой волны и история приёма на карте.",
+        "DayZ Experimental — добавлена поддержка второй версии игры.",
+        "Обновления — отдельное окно показывает ход установки и её результат.",
+        "Безопасность — обновлены компоненты программы и усилена защита карты и диагностики."
+      ],
+      "en": [
+        "Interface — updated menus, buttons and tool styling.",
+        "XAM map — radio data appears next to the map. Copy the latest three coordinate pairs.",
+        "Crosshair — fine position adjustment in 0.1 or 1 pixel steps.",
+        "Auto-lean — added a mode using the game's control settings.",
+        "Radio — updated waveform and received history on the map.",
+        "DayZ Experimental — added support for the second game edition.",
+        "Updates — a dedicated window shows installation stages and the result.",
+        "Security — updated components and strengthened map and diagnostics protection."
+      ]
     }
   },
   {

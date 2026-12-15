@@ -93,7 +93,7 @@ function download(ctx, c) {
     '<li><a href="' + html(r.url) + '"><strong' + (r === release ? ' class="release-version"' : '') + '>' +
     html(r.version) + ' <span class="release-channel">' + html(r.channel) +
     '</span><time datetime="' + html(r.date) + '">' + html(date.format(new Date(r.date))) +
-    '</time></strong>' + c.p(r.notes[lang]) + '<span class="arrow" aria-hidden="true">›</span></a></li>').join('\n') + '</ul>';
+    '</time></strong>' + '<div class="release-description">' + c.p(r.notes[lang]) + (r.changes?.[lang]?.length ? '<ul class="release-changes">' + r.changes[lang].map(item => '<li>' + c.escape(item) + '</li>').join('') + '</ul>' : '') + '</div><span class="arrow" aria-hidden="true">›</span></a></li>').join('\n') + '</ul>';
   const checksum = release.sha256 ? '<details class="release-checksum"><summary>' + c.escape(t.checksum) +
     '</summary><code>' + html(release.sha256) + '</code></details>' : '';
   return [
@@ -106,7 +106,7 @@ function download(ctx, c) {
     '</div></article></div></section>',
     c.section('requirements', c.head(t.requirements) + c.features(t.facts), 'alt'),
     c.section('first', c.head(t.first) + c.features(t.steps, 'steps')),
-    c.section('update', c.head(t.update) + c.features(t.updateSteps, 'steps') + '<div class="update-note">' + c.p(t.updateNote) + '</div><div class="update-note">' + c.heading(3, t.recoveryTitle) + t.recoveryNotes.map(c.p).join('') + '</div>', 'alt'),
+    c.section('update', c.head(t.update) + c.features(t.updateSteps, 'steps') + '<div class="update-note">' + c.p(t.updateNote) + '</div><div class="update-note">' + c.heading(3, t.recoveryTitle) + t.recoveryNotes.map(c.p).join('') + '<details class="recovery-help"><summary>' + c.escape(t.recoveryHelpTitle) + '</summary>' + c.p(t.recoveryHelp) + '</details></div>', 'alt'),
     c.section('history', c.head(t.history, t.historyText) + releaseHistory + checksum +
       '<div class="actions archive-action">' + c.button('archive', t.archive, 'secondary') + '</div>'),
     c.faq(t.faq),
