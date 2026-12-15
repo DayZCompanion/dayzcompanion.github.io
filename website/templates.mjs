@@ -89,11 +89,15 @@ function download(ctx, c) {
   const { lang, copy, release, releases } = ctx;
   const t = copy.download, { ui } = copy;
   const date = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
-  const releaseHistory = '<ul class="releases">' + releases.map(r =>
-    '<li><a href="' + html(r.url) + '"><strong' + (r === release ? ' class="release-version"' : '') + '>' +
+  const releaseHistory = '<ul class="releases release-history">' + releases.map(r =>
+    '<li><details class="release-entry"><summary><strong' + (r === release ? ' class="release-version"' : '') + '>' +
     html(r.version) + ' <span class="release-channel">' + html(r.channel) +
     '</span><time datetime="' + html(r.date) + '">' + html(date.format(new Date(r.date))) +
-    '</time></strong>' + '<div class="release-description">' + c.p(r.notes[lang]) + (r.changes?.[lang]?.length ? '<ul class="release-changes">' + r.changes[lang].map(item => '<li>' + c.escape(item) + '</li>').join('') + '</ul>' : '') + '</div><span class="arrow" aria-hidden="true">›</span></a></li>').join('\n') + '</ul>';
+    '</time></strong><span class="release-intro">' + c.escape(r.notes[lang]) +
+    '</span><span class="release-chevron" aria-hidden="true"></span></summary>' +
+    '<div class="release-description">' + (r.changes?.[lang]?.length ?
+      '<ul class="release-changes">' + r.changes[lang].map(item => '<li>' + c.escape(item) + '</li>').join('') + '</ul>' :
+      c.p(r.notes[lang])) + '</div></details></li>').join('\n') + '</ul>';
   const checksum = release.sha256 ? '<details class="release-checksum"><summary>' + c.escape(t.checksum) +
     '</summary><code>' + html(release.sha256) + '</code></details>' : '';
   return [

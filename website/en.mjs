@@ -109,7 +109,7 @@ export default {
     recoveryNotes: ["If the old version opens again, leftover files from an earlier installation may be the cause. If your update worked, no extra action is needed.", "We are preparing 1.7.2 and a separate recovery package. Only users whose normal update fails will need it. Settings and history will be preserved.", "Version 1.7.2 is still being tested. The recovery download will appear here after release."],
     recoveryHelpTitle: "What can I do now?",
     recoveryHelp: "Download the current ZIP and extract it into a new folder. Fully exit the old app, including its icon near the clock, then open the new copy. Do not delete your settings folder. If you need help, use the [feedback form](form).",
-    historyText: 'The main changes in stable releases. Each entry links to its files and notes on GitHub.',
+    historyText: 'Expand any version to see what changed.',
     archive: 'Official GitHub releases', checksum: 'SHA-256 checksum',
     faq: [
       ["Why did the window disappear when I started installing an update?","This is normal behaviour in version 1.7.0 STABLE. After downloading the update, the app closes to install the files, and this stage does not yet show a progress indicator. Wait for the updated app to launch automatically. If it does not reopen after an extended wait, report the issue using the [feedback form](form)."],

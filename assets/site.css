@@ -647,3 +647,24 @@ body.lightbox-open { overflow: hidden; }
 #update .recovery-help summary { cursor: pointer; font-weight: 600; color: var(--ink); }
 #update .update-note h3 { margin-bottom: 12px; }
 #update .update-note p + p, #update .recovery-help p { margin-top: 10px; }
+
+/* Expandable release history: native controls, no navigation or JavaScript. */
+.release-history { display: grid; gap: 10px; }
+.release-history > li + li { border-top: 0; }
+.release-entry { border: 1px solid var(--line); border-radius: var(--radius); background: var(--layer); }
+.release-entry > summary { display: grid; grid-template-columns: minmax(120px,9rem) minmax(0,1fr) 20px; align-items: center; gap: 10px 24px; list-style: none; cursor: pointer; padding: 18px 20px; border-radius: var(--radius); }
+.release-entry > summary::-webkit-details-marker { display: none; }
+.release-entry > summary::marker { content: ""; }
+.release-entry > summary:hover { background: var(--accent-wash); }
+.release-entry[open] > summary { border-bottom: 1px solid var(--line); border-radius: var(--radius) var(--radius) 0 0; }
+.release-entry .release-version { color: var(--signal); }
+.release-entry .release-intro { color: var(--quiet); }
+.release-chevron { justify-self: end; width: 9px; height: 9px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin: 0 4px 5px 0; }
+.release-entry[open] .release-chevron { transform: rotate(225deg); margin-bottom: -3px; }
+.release-entry .release-description { padding: 6px 20px 20px; }
+@media (max-width: 620px) {
+  .release-entry > summary { grid-template-columns: minmax(0,1fr) 20px; gap: 6px 14px; padding: 15px 16px; }
+  .release-entry .release-intro { grid-column: 1; grid-row: 2; }
+  .release-entry .release-chevron { grid-column: 2; grid-row: 1 / span 2; }
+  .release-entry .release-description { padding-inline: 16px; }
+}

@@ -87,8 +87,13 @@ for (const lang of languages) {
   assert(download.includes(testRecord.zip) && download.includes('321&nbsp;'));
   assert(download.includes('data-release-version="' + hypothetical + '"'));
   assert(download.includes(hypothetical + ' STABLE') && download.includes('datetime="' + current.date + '"'));
+  const history = download.match(/<ul class="releases release-history">.*?<details class="release-checksum"/s)[0];
+  assert.equal((history.match(/<details class="release-entry">/g) || []).length, records.length + 1);
+  assert(!history.includes('<a '), 'Version cards must not navigate away');
   for (const release of records) {
-    assert(download.includes(release.url) && download.includes('datetime="' + release.date + '"'));
+    assert(history.includes('datetime="' + release.date + '"'));
+    assert(history.includes(release.version + ' <span class="release-channel">'));
+    assert(!history.includes(release.url));
   }
   assert(!download.includes(current.zip));
 }

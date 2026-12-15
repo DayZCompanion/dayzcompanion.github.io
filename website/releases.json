@@ -45,8 +45,26 @@
     "url": "https://github.com/Surik115/dayz-companion-releases/releases/tag/v1.7.0",
     "sha256": "7351b3ed00c61461bc40f4f2c1a10cd2f8e645c20aa33a78315ab8a43eee96f7",
     "notes": {
-      "ru": "Центр управления объединяет девять инструментов, настройки и обслуживание. В комплекте полный Windows ZIP, подписанный обновлятор и отдельный пакет перехода со старой установки.",
-      "en": "The control centre brings nine tools, settings and maintenance together. The release includes the full Windows ZIP, a signed updater and a separate migration package for older installations."
+      "ru": "Новый центр управления и улучшенное обслуживание игры.",
+      "en": "A new control centre and improved game maintenance."
+    },
+    "changes": {
+      "ru": [
+        "Все девять инструментов собраны в одном окне.",
+        "Русский и английский интерфейс с переключением языка.",
+        "Карта XAM с панелью управления Companion.",
+        "Диагностика и отчёты, которые остаются на компьютере.",
+        "Очистка диагностических файлов с подтверждением пользователя.",
+        "Обновление с сохранением папки программы, настроек и истории."
+      ],
+      "en": [
+        "All nine tools in one window.",
+        "Russian and English interface with language switching.",
+        "XAM map with a Companion control panel.",
+        "Diagnostics and reports stored on your computer.",
+        "Diagnostic file cleanup with user confirmation.",
+        "Updates retain the application folder, settings and history."
+      ]
     }
   },
   {
@@ -55,8 +73,22 @@
     "date": "2026-11-05",
     "url": "https://github.com/Surik115/dayz-companion-releases/releases/tag/v1.6.4",
     "notes": {
-      "ru": "Обновлятор заменяет программу в её текущей папке и сохраняет пользовательские настройки и историю Nasdara. Для старых установок выпущен отдельный комплект Update-Existing.",
-      "en": "The updater replaces the app in its existing folder and keeps user settings and Nasdara history. A separate Update-Existing package is available for older installations."
+      "ru": "Обновление программы без переноса в другую папку.",
+      "en": "Updates without moving the application to another folder."
+    },
+    "changes": {
+      "ru": [
+        "Новая версия устанавливается в существующую папку.",
+        "Настройки, история Nasdara и ярлыки сохраняются.",
+        "Если новая версия не запустится, предусмотрен возврат к прежней.",
+        "Отдельный комплект Update-Existing для перехода со старых версий."
+      ],
+      "en": [
+        "The new version installs in the existing folder.",
+        "Settings, Nasdara history and shortcuts are retained.",
+        "Rollback is available if the new version fails to start.",
+        "A separate Update-Existing package for older installations."
+      ]
     }
   },
   {
@@ -65,8 +97,20 @@
     "date": "2026-10-26",
     "url": "https://github.com/Surik115/dayz-companion-releases/releases/tag/v1.6.1",
     "notes": {
-      "ru": "Стабильный выпуск с полным архивом Windows и отдельным обновлятором. Подпись Ed25519 позволяет проверять подлинность метаданных обновления.",
-      "en": "A stable release with a full Windows archive and a separate updater. An Ed25519 signature verifies the authenticity of update metadata."
+      "ru": "Подписанные обновления и отдельный установщик обновлений.",
+      "en": "Signed updates and a standalone updater."
+    },
+    "changes": {
+      "ru": [
+        "Полный ZIP для Windows с необходимыми файлами.",
+        "Отдельный обновлятор DayZ Companion.",
+        "Проверка подлинности обновлений цифровой подписью."
+      ],
+      "en": [
+        "Complete Windows ZIP with the required files.",
+        "Standalone DayZ Companion updater.",
+        "Digital signature verification for updates."
+      ]
     }
   }
 ]
