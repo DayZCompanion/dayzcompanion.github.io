@@ -678,3 +678,9 @@ body.lightbox-open { overflow: hidden; }
   .release-entry .release-chevron { grid-column: 2; grid-row: 1 / span 2; }
   .release-entry .release-description { padding-inline: 16px; }
 }
+
+/* Keep historical gameplay separate from the current app interface. */
+.gameplay-archive { margin-top: 24px; padding: 16px 20px; background: var(--layer); border-radius: var(--radius); }
+.gameplay-archive > summary { cursor: pointer; font-weight: 650; }
+.gameplay-archive > p { color: var(--quiet); margin: 12px 0 18px; }
+@media (max-width: 620px) { .gameplay-archive { padding: 14px; } }

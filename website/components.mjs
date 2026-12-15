@@ -87,7 +87,7 @@ export function components({ lang, copy, release }) {
   function image(shot, label, isHero = false, className = '', carousel = false) {
     return '<img src="' + asset(shot.thumb) + '"' + (className ? ' class="' + className + '"' : '') +
       ' width="' + shot.width + '" height="' + shot.height + '" alt="' + escape(label) + '"' +
-      (isHero ? ' srcset="' + asset(shot.mobile) + ' 480w, ' + asset(shot.thumb) + ' 800w, ' + asset('stable-home-' + lang + '-full.webp') + ' ' + shot.width + 'w" sizes="(max-width: 1030px) 90vw, (max-width: 1600px) 57vw, 930px"' : '') +
+      (isHero ? ' srcset="' + asset(shot.mobile) + ' 480w, ' + asset(shot.thumb) + ' 800w, ' + asset(shot.file) + ' ' + shot.width + 'w" sizes="(max-width: 1030px) 90vw, (max-width: 1600px) 57vw, 930px"' : '') +
       (carousel && shot.width > 800 ? ' srcset="' + asset(shot.thumb) + ' 800w, ' + asset(shot.file) + ' ' + shot.width + 'w" sizes="(max-width: 740px) 90vw, (max-width: 1600px) 67vw, 1050px"' : '') +
       (isHero ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"') + '>';
   }

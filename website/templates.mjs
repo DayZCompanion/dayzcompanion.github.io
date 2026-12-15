@@ -51,12 +51,23 @@ function demoFor(ctx) {
     return { shot, label, caption: shot.note ? caption + '. ' + shot.note[lang] : caption };
   });
   if (preview.length === 0) throw new Error('Missing interface screenshot for ' + page.id);
-  if (page.id === 'morse') preview.push({ shot: demo.hud, label: t.hud[0], caption: t.hud[1] });
-  const localizedGameplay = lang === 'en' ? demo.gameplayEn?.[page.id] : null;
-  for (const shot of localizedGameplay ?? demo.gameplay?.[page.id] ?? []) {
-    preview.push({ shot, label: shot.label[lang], caption: shot.caption[lang] });
-  }
   return preview;
+}
+
+function archivalGameplay(ctx, c) {
+  const { page, lang, copy, demo } = ctx;
+  const t = copy[page.id];
+  const items = [];
+  if (page.id === 'morse') items.push({ shot: demo.hud, label: t.hud[0], caption: t.hud[1] });
+  const localized = lang === 'en' ? demo.gameplayEn?.[page.id] : null;
+  for (const shot of localized ?? demo.gameplay?.[page.id] ?? []) {
+    items.push({ shot, label: shot.label[lang], caption: shot.caption[lang] });
+  }
+  if (!items.length) return '';
+  const title = lang === 'ru' ? 'Архивные игровые кадры' : 'Archived gameplay screenshots';
+  const note = lang === 'ru' ? 'Записи предыдущих версий. Внешний вид интерфейса в них может отличаться от текущего.' :
+    'Recordings of earlier versions. Their interface may differ from the current version.';
+  return '<details class="gameplay-archive"><summary>' + c.escape(title) + '</summary>' + c.p(note) + c.demoCarousel(items) + '</details>';
 }
 
 function tool(ctx, c) {
@@ -75,7 +86,7 @@ function tool(ctx, c) {
     '</div></div>' + (t.visual ? '<div class="hero-visual"><strong>' + c.escape(t.visual[0]) + '</strong>' + c.p(t.visual[1]) + '</div>' : '') + '</div></section>',
     section('capabilities', '<div class="capability-grid count-' + t.capabilities.length + (page.id === 'xam-map' ? ' map-capabilities' : '') + '" role="group" aria-label="' + c.escape(ui.capabilities) + '">' +
       t.capabilities.map(([title, description]) => '<article>' + c.heading(2,title) + c.p(description) + '</article>').join('') + '</div>', 'compact'),
-    section('demo', c.demoCarousel(gallery), 'compact'),
+    section('demo', c.demoCarousel(gallery) + archivalGameplay(ctx, c), 'compact'),
     '<span id="download"></span>',
     page.id === 'xam-map' ? '<span id="nasdara"></span>' : '',
     section('guide', c.head(lang === 'ru' ? 'Как настроить' : 'How to set up') + c.features(t.guide[1], 'steps')),

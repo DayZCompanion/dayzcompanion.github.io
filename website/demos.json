@@ -1,37 +1,72 @@
 {
   "magnifier": {
     "ru": {
-      "file": "stable-magnifier-ru.webp",
-      "width": 1100,
-      "height": 700
+      "file": "stable172-magnifier-ru.webp",
+      "thumb": "stable172-magnifier-ru-800.webp",
+      "width": 1240,
+      "height": 760
+    },
+    "en": {
+      "file": "stable172-magnifier-en.webp",
+      "thumb": "stable172-magnifier-en-800.webp",
+      "width": 1240,
+      "height": 760
     }
   },
   "morse": {
     "ru": {
-      "file": "stable-morse-ru.webp",
-      "width": 1100,
-      "height": 700
+      "file": "stable172-morse-ru.webp",
+      "thumb": "stable172-morse-ru-800.webp",
+      "width": 1240,
+      "height": 760
+    },
+    "en": {
+      "file": "stable172-morse-en.webp",
+      "thumb": "stable172-morse-en-800.webp",
+      "width": 1240,
+      "height": 760
     }
   },
   "gamma": {
     "ru": {
-      "file": "stable-gamma-ru.webp",
-      "width": 1100,
-      "height": 700
+      "file": "stable172-gamma-ru.webp",
+      "thumb": "stable172-gamma-ru-800.webp",
+      "width": 1240,
+      "height": 760
+    },
+    "en": {
+      "file": "stable172-gamma-en.webp",
+      "thumb": "stable172-gamma-en-800.webp",
+      "width": 1240,
+      "height": 760
     }
   },
   "code-lock": {
     "ru": {
-      "file": "stable-code-lock-ru.webp",
-      "width": 1100,
-      "height": 700
+      "file": "stable172-code-lock-ru.webp",
+      "thumb": "stable172-code-lock-ru-800.webp",
+      "width": 1240,
+      "height": 760
+    },
+    "en": {
+      "file": "stable172-code-lock-en.webp",
+      "thumb": "stable172-code-lock-en-800.webp",
+      "width": 1240,
+      "height": 760
     }
   },
   "auto-lean": {
     "ru": {
-      "file": "stable-auto-lean-ru.webp",
-      "width": 1100,
-      "height": 700
+      "file": "stable172-auto-lean-ru.webp",
+      "thumb": "stable172-auto-lean-ru-800.webp",
+      "width": 1240,
+      "height": 760
+    },
+    "en": {
+      "file": "stable172-auto-lean-en.webp",
+      "thumb": "stable172-auto-lean-en-800.webp",
+      "width": 1240,
+      "height": 760
     }
   },
   "hud": {
@@ -43,102 +78,98 @@
   "interface": {
     "magnifier": [
       {
-        "file": "interface-magnifier-20261124.webp",
-        "thumb": "interface-magnifier-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-magnifier-ru.webp",
+        "thumb": "stable172-magnifier-ru-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "morse": [
       {
-        "file": "interface-morse-20261124.webp",
-        "thumb": "interface-morse-20261124-800.webp",
-        "width": 1241,
-        "height": 792,
-        "note": {
-          "ru": "PIN-коды в истории передач скрыты.",
-          "en": "PIN codes in transmission history are hidden."
-        }
+        "file": "stable172-morse-ru.webp",
+        "thumb": "stable172-morse-ru-800.webp",
+        "width": 1240,
+        "height": 760
       },
       {
-        "file": "interface-morse-details-20261124.webp",
-        "thumb": "interface-morse-details-20261124-800.webp",
-        "width": 1241,
-        "height": 792,
+        "file": "stable172-morse-details-ru.webp",
+        "thumb": "stable172-morse-details-ru-800.webp",
+        "width": 1240,
+        "height": 760,
         "label": {
-          "ru": "Морзе Nasdara · журнал и схема бункеров",
-          "en": "Nasdara Morse decoder · history and bunker map"
+          "ru": "Морзе Nasdara · пример истории передач",
+          "en": "Nasdara Morse decoder · example transmission history"
         },
         "note": {
-          "ru": "PIN-коды в истории передач скрыты.",
-          "en": "PIN codes in transmission history are hidden."
+          "ru": "Демонстрационные координаты и PIN. Не запись игровой сессии.",
+          "en": "Example coordinates and PINs. Not a gameplay recording."
         }
       }
     ],
     "gamma": [
       {
-        "file": "interface-gamma-20261124.webp",
-        "thumb": "interface-gamma-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-gamma-ru.webp",
+        "thumb": "stable172-gamma-ru-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "earplugs": [
       {
-        "file": "interface-earplugs-20261124.webp",
-        "thumb": "interface-earplugs-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-earplugs-ru.webp",
+        "thumb": "stable172-earplugs-ru-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "auto-run": [
       {
-        "file": "interface-auto-run-20261124.webp",
-        "thumb": "interface-auto-run-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-auto-run-ru.webp",
+        "thumb": "stable172-auto-run-ru-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "crosshair": [
       {
-        "file": "interface-crosshair-20261124.webp",
-        "thumb": "interface-crosshair-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-crosshair-ru.webp",
+        "thumb": "stable172-crosshair-ru-800.webp",
+        "width": 1240,
+        "height": 760
       },
       {
-        "file": "interface-crosshair-details-20261124.webp",
-        "thumb": "interface-crosshair-details-20261124-800.webp",
-        "width": 1241,
-        "height": 792,
+        "file": "stable172-crosshair-details-ru.webp",
+        "thumb": "stable172-crosshair-details-ru-800.webp",
+        "width": 1240,
+        "height": 760,
         "label": {
-          "ru": "Прицел · внешний вид и положение",
-          "en": "Crosshair · appearance and position"
+          "ru": "Прицел · увеличенный предпросмотр и точная настройка",
+          "en": "Crosshair · enlarged preview and fine adjustment"
         }
       }
     ],
     "code-lock": [
       {
-        "file": "interface-code-lock-20261124.webp",
-        "thumb": "interface-code-lock-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-code-lock-ru.webp",
+        "thumb": "stable172-code-lock-ru-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "xam-map": [
       {
-        "file": "interface-xam-map-20261124.webp",
-        "thumb": "interface-xam-map-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-xam-map-ru.webp",
+        "thumb": "stable172-xam-map-ru-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "auto-lean": [
       {
-        "file": "interface-auto-lean-20261124.webp",
-        "thumb": "interface-auto-lean-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-auto-lean-ru.webp",
+        "thumb": "stable172-auto-lean-ru-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ]
   },
@@ -241,102 +272,98 @@
   "interfaceEn": {
     "magnifier": [
       {
-        "file": "interface-magnifier-en-20261124.webp",
-        "thumb": "interface-magnifier-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-magnifier-en.webp",
+        "thumb": "stable172-magnifier-en-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "morse": [
       {
-        "file": "interface-morse-en-20261124.webp",
-        "thumb": "interface-morse-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792,
-        "note": {
-          "ru": "PIN-коды в истории передач скрыты.",
-          "en": "PIN codes in transmission history are hidden."
-        }
+        "file": "stable172-morse-en.webp",
+        "thumb": "stable172-morse-en-800.webp",
+        "width": 1240,
+        "height": 760
       },
       {
-        "file": "interface-morse-details-en-20261124.webp",
-        "thumb": "interface-morse-details-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792,
+        "file": "stable172-morse-details-en.webp",
+        "thumb": "stable172-morse-details-en-800.webp",
+        "width": 1240,
+        "height": 760,
         "label": {
-          "ru": "Морзе Nasdara · журнал и схема бункеров",
-          "en": "Nasdara Morse decoder · history and bunker map"
+          "ru": "Морзе Nasdara · пример истории передач",
+          "en": "Nasdara Morse decoder · example transmission history"
         },
         "note": {
-          "ru": "PIN-коды в истории передач скрыты.",
-          "en": "PIN codes in transmission history are hidden."
+          "ru": "Демонстрационные координаты и PIN. Не запись игровой сессии.",
+          "en": "Example coordinates and PINs. Not a gameplay recording."
         }
       }
     ],
     "gamma": [
       {
-        "file": "interface-gamma-en-20261124.webp",
-        "thumb": "interface-gamma-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-gamma-en.webp",
+        "thumb": "stable172-gamma-en-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "earplugs": [
       {
-        "file": "interface-earplugs-en-20261124.webp",
-        "thumb": "interface-earplugs-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-earplugs-en.webp",
+        "thumb": "stable172-earplugs-en-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "auto-run": [
       {
-        "file": "interface-auto-run-en-20261124.webp",
-        "thumb": "interface-auto-run-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-auto-run-en.webp",
+        "thumb": "stable172-auto-run-en-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "crosshair": [
       {
-        "file": "interface-crosshair-en-20261124.webp",
-        "thumb": "interface-crosshair-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-crosshair-en.webp",
+        "thumb": "stable172-crosshair-en-800.webp",
+        "width": 1240,
+        "height": 760
       },
       {
-        "file": "interface-crosshair-details-en-20261124.webp",
-        "thumb": "interface-crosshair-details-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792,
+        "file": "stable172-crosshair-details-en.webp",
+        "thumb": "stable172-crosshair-details-en-800.webp",
+        "width": 1240,
+        "height": 760,
         "label": {
-          "ru": "Прицел · внешний вид и положение",
-          "en": "Crosshair · appearance and position"
+          "ru": "Прицел · увеличенный предпросмотр и точная настройка",
+          "en": "Crosshair · enlarged preview and fine adjustment"
         }
       }
     ],
     "code-lock": [
       {
-        "file": "interface-code-lock-en-20261124.webp",
-        "thumb": "interface-code-lock-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-code-lock-en.webp",
+        "thumb": "stable172-code-lock-en-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "xam-map": [
       {
-        "file": "interface-xam-map-en-20261124.webp",
-        "thumb": "interface-xam-map-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-xam-map-en.webp",
+        "thumb": "stable172-xam-map-en-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ],
     "auto-lean": [
       {
-        "file": "interface-auto-lean-en-20261124.webp",
-        "thumb": "interface-auto-lean-en-20261124-800.webp",
-        "width": 1241,
-        "height": 792
+        "file": "stable172-auto-lean-en.webp",
+        "thumb": "stable172-auto-lean-en-800.webp",
+        "width": 1240,
+        "height": 760
       }
     ]
   },
@@ -435,5 +462,61 @@
         }
       }
     ]
+  },
+  "earplugs": {
+    "ru": {
+      "file": "stable172-earplugs-ru.webp",
+      "thumb": "stable172-earplugs-ru-800.webp",
+      "width": 1240,
+      "height": 760
+    },
+    "en": {
+      "file": "stable172-earplugs-en.webp",
+      "thumb": "stable172-earplugs-en-800.webp",
+      "width": 1240,
+      "height": 760
+    }
+  },
+  "auto-run": {
+    "ru": {
+      "file": "stable172-auto-run-ru.webp",
+      "thumb": "stable172-auto-run-ru-800.webp",
+      "width": 1240,
+      "height": 760
+    },
+    "en": {
+      "file": "stable172-auto-run-en.webp",
+      "thumb": "stable172-auto-run-en-800.webp",
+      "width": 1240,
+      "height": 760
+    }
+  },
+  "crosshair": {
+    "ru": {
+      "file": "stable172-crosshair-ru.webp",
+      "thumb": "stable172-crosshair-ru-800.webp",
+      "width": 1240,
+      "height": 760
+    },
+    "en": {
+      "file": "stable172-crosshair-en.webp",
+      "thumb": "stable172-crosshair-en-800.webp",
+      "width": 1240,
+      "height": 760
+    }
+  },
+  "xam-map": {
+    "ru": {
+      "file": "stable172-xam-map-ru.webp",
+      "thumb": "stable172-xam-map-ru-800.webp",
+      "width": 1240,
+      "height": 760
+    },
+    "en": {
+      "file": "stable172-xam-map-en.webp",
+      "thumb": "stable172-xam-map-en-800.webp",
+      "width": 1240,
+      "height": 760
+    }
   }
 }

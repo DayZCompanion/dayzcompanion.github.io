@@ -60,15 +60,15 @@ export function orderReleases(records) {
 }
 
 // Capture provenance is independent of the current release.
-export const screenshotRelease = '1.7.0';
+export const screenshotRelease = '1.7.2';
 export const shots = Object.fromEntries(languages.map(lang => [
   lang,
   Object.fromEntries(['home', 'tools', 'diagnostics'].map(id => [
     id, {
-      file: 'stable-' + id + (lang === 'ru' ? '.png' : '-en.jpg'),
-      thumb: 'stable-' + id + '-' + lang + '-800.webp',
-      ...(id === 'home' ? { mobile: 'stable-home-' + lang + '-480.webp' } : {}),
-      width: lang === 'ru' ? 1440 : 1242, height: lang === 'ru' ? 900 : 792,
+      file: 'stable172-' + id + '-' + lang + '.webp',
+      thumb: 'stable172-' + id + '-' + lang + '-800.webp',
+      ...(id === 'home' ? { mobile: 'stable172-home-' + lang + '-480.webp' } : {}),
+      width: 1240, height: 760,
     },
   ])),
 ]));
