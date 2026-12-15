@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.7.1",
+    "channel": "STABLE",
+    "date": "2026-12-15",
+    "platform": "Windows x64",
+    "bytes": 319229096,
+    "zip": "https://github.com/Surik115/dayz-companion-releases/releases/download/v1.7.1/DayZCompanion-1.7.1-Windows.zip",
+    "url": "https://github.com/Surik115/dayz-companion-releases/releases/tag/v1.7.1",
+    "sha256": "884b6e0cbe4c7bf2f059b0d77ac9e5bca6e7a9a96455bc275b85deaf6d011ed7",
+    "notes": {
+      "ru": "Обновлён интерфейс Field Manual, отдельное окно установки с реальными этапами и результатом, панель радио на карте XAM, точная настройка прицела с шагом 0,1 пикселя, дополнительный режим автонаклонов и поддержка DayZ Experimental. Обновлены зависимости и усилена защита локальной диагностики и карты. Сохранены девять инструментов и стабильная логика захвата лупы.",
+      "en": "Updated Field Manual interface, dedicated installation window with real stages and results, XAM map radio panel, 0.1-pixel crosshair calibration, an additional auto-lean mode and DayZ Experimental support. Updated dependencies and hardened local diagnostics and map handling. All nine tools and the stable magnifier capture logic are retained."
+    }
+  },
+  {
     "version": "1.7.0",
     "channel": "STABLE",
     "date": "2026-11-20",

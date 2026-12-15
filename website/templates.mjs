@@ -106,7 +106,7 @@ function download(ctx, c) {
     '</div></article></div></section>',
     c.section('requirements', c.head(t.requirements) + c.features(t.facts), 'alt'),
     c.section('first', c.head(t.first) + c.features(t.steps, 'steps')),
-    c.section('update', c.head(t.update) + c.features(t.updateSteps, 'steps') + '<div class="update-note">' + c.p(t.updateNote) + '</div>', 'alt'),
+    c.section('update', c.head(t.update) + c.features(t.updateSteps, 'steps') + '<div class="update-note">' + c.p(t.updateNote) + '</div><div class="update-note">' + c.heading(3, t.recoveryTitle) + t.recoveryNotes.map(c.p).join('') + '</div>', 'alt'),
     c.section('history', c.head(t.history, t.historyText) + releaseHistory + checksum +
       '<div class="actions archive-action">' + c.button('archive', t.archive, 'secondary') + '</div>'),
     c.faq(t.faq),
