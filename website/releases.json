@@ -1,5 +1,36 @@
 [
   {
+    "version": "1.7.3",
+    "channel": "STABLE",
+    "date": "2026-12-16",
+    "platform": "Windows x64",
+    "bytes": 319231669,
+    "zip": "https://github.com/Surik115/dayz-companion-releases/releases/download/v1.7.3/DayZCompanion-1.7.3-Windows.zip",
+    "url": "https://github.com/Surik115/dayz-companion-releases/releases/tag/v1.7.3",
+    "sha256": "5590a2091e331873a7719b64ef3008de015ca121178c1b249d33102af3603246",
+    "recovery": {
+      "url": "https://github.com/Surik115/dayz-companion-releases/releases/download/v1.7.3/DayZCompanion-1.7.3-Update-Existing-STABLE.zip",
+      "bytes": 370296950,
+      "sha256": "c7e8592c1c9674163b9c7d7c04caf28871345b4ee8dd27982b9805aed9ac5130"
+    },
+    "notes": {
+      "ru": "Улучшения интерфейса и надёжности повторного запуска.",
+      "en": "Interface and repeat-launch reliability improvements."
+    },
+    "changes": {
+      "ru": [
+        "Небольшие правки оформления и читаемости интерфейса.",
+        "Уточнено предупреждение для динамического автонаклона: перед использованием транспорта выключите его или выберите нативный режим.",
+        "Улучшено открытие уже запущенного окна при повторном запуске DayZ Companion."
+      ],
+      "en": [
+        "Minor interface and readability improvements.",
+        "Clarified the Dynamic Auto Lean warning: turn it off before using a vehicle, or choose Native mode.",
+        "Improved activation of the existing window when DayZ Companion is launched again."
+      ]
+    }
+  },
+  {
     "version": "1.7.2",
     "channel": "STABLE",
     "date": "2026-12-15",
