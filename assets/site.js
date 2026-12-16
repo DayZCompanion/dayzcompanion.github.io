@@ -340,3 +340,6 @@
   root.classList.add('kb-enhanced');for(const c of root.querySelectorAll('[data-kb-controls]'))c.hidden=false;
   window.addEventListener('hashchange',revealHash);update();revealHash();
 })();
+
+(()=>{const en=document.documentElement.lang==='en';const q=s=>document.querySelector(s);const side=q('.kb-side');if(side&&side.querySelector('.kb-filters')){let b=document.createElement('button');b.type='button';b.className='btn secondary review-kb-toggle';b.textContent=en?'Show categories':'Показать категории';b.setAttribute('aria-expanded','false');const m=matchMedia('(max-width:540px)');const apply=()=>{b.hidden=!m.matches;side.dataset.reviewCollapsed=m.matches?'true':'false';b.setAttribute('aria-expanded',String(!m.matches));};b.onclick=()=>{const open=side.dataset.reviewCollapsed==='true';side.dataset.reviewCollapsed=String(!open);b.setAttribute('aria-expanded',String(open));b.textContent=open?(en?'Hide categories':'Скрыть категории'):(en?'Show categories':'Показать категории');};side.prepend(b);apply();m.addEventListener('change',apply);}
+})();

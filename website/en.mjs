@@ -51,7 +51,7 @@ export default {
     toDemo: 'View demo', zoom: 'Enlarge', prev: 'Previous screenshot',
     next: 'Next screenshot', close: 'Close viewer',
     cookieTitle: 'Cookies and analytics',
-    cookie: "We use Yandex Metrica and cookies to analyse website traffic. [Privacy policy](privacy).",
+    cookie: "We use cookies and Yandex Metrica for analytics. [Privacy policy](privacy).",
     dismiss: 'Got it', latest: 'Latest version', mb: 'MB',
   },
   home: {

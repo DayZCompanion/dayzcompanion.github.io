@@ -684,3 +684,22 @@ body.lightbox-open { overflow: hidden; }
 .demo-video h3 { margin: 0 0 8px; }
 .demo-video p { color: var(--quiet); margin: 0 0 16px; }
 .demo-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0d0f10; border-radius: 6px; }
+
+/* Unslop proposal: Field Manual palette and assets retained */
+h1,h2,h3{letter-spacing:-.025em;font-weight:650}
+.eyebrow{letter-spacing:.025em;text-transform:none;font-weight:600}
+.home-hero h1{font-size:clamp(2.25rem,3.6vw,3.9rem);line-height:1.12}
+.home-hero .hero-grid{min-height:min(660px,calc(100svh - 75px));padding-block:clamp(40px,6vw,84px)}
+.home-hero .hero-support-link{font-size:.98rem;color:var(--quiet);font-weight:600;min-height:36px}
+.home-hero .hero-support-link:hover{color:var(--signal)}
+.review-version{font-size:.82rem;color:var(--quiet);margin-top:10px;line-height:1.4}
+.feature-hero h1{font-size:clamp(2.1rem,4.7vw,4.25rem);line-height:1.12}
+@media(min-width:1031px){.feature-hero .hero-grid{min-height:clamp(550px,40vw,650px);padding-block:72px 72px;align-items:center}}
+#tools .tool-more{padding:4px 8px;font-weight:600;background:transparent}
+.tool-catalog .tool-card-content{gap:12px;padding:16px}
+.review-demo-jump{display:inline-flex;align-items:center;min-height:44px;margin-left:12px;color:var(--ink);font-size:.92rem;text-underline-offset:4px}
+.cookie-notice{gap:12px;padding:12px 16px}
+.cookie-notice p{font-size:.8rem;line-height:1.45}
+.cookie-notice strong{font-size:.86rem}
+@media(max-width:540px){.cookie-notice{flex-direction:row;align-items:center;padding:10px 12px;gap:10px}.cookie-notice button{align-self:center;min-height:44px}.cookie-notice strong{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.home-hero .hero-grid{padding-block:32px 28px}.home-hero h1{font-size:clamp(2rem,9vw,2.6rem)}.feature-hero .hero-grid{padding-block:36px 32px}.review-demo-jump{margin-left:0;display:flex}.kb-side .kb-filters{display:grid;grid-template-columns:1fr 1fr;gap:4px}.kb-side .kb-filters button{min-width:0;text-align:left;white-space:normal}.review-kb-toggle{width:100%;text-align:left;margin-bottom:8px;min-height:44px}.kb-side[data-review-collapsed="true"] .kb-filters{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

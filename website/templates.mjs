@@ -12,6 +12,7 @@ function home(ctx, c) {
     '<p class="eyebrow">' + c.escape(t.eyebrow) + '</p><h1>' + t.headline.map(c.escape).join('<br> ') +
     '</h1><p class="lead">' + c.escape(t.lead) +
     '</p><div class="actions home-download-actions">' + downloadActions + '</div>' +
+    '<p class="review-version">' + c.escape(release.version) + ' STABLE · Windows x64 · ZIP · ' + Math.round(release.bytes / 1e6) + ' ' + c.escape(ui.mb) + '</p>' +
     c.link('#donate', ui.support, 'hero-support-link', '<span class="heart" aria-hidden="true">&#9825;</span>') +
     '</div><figure class="hero-shot">' +
     c.image(shots[lang].home, t.shots.home, true) + '</figure></div></section>',
@@ -88,6 +89,7 @@ function tool(ctx, c) {
     ')"><div class="wrap hero-grid"><div class="hero-copy"><div class="hero-identity">' + icon(page.icon) +
     c.escape(ui.tool) + '</div>' + c.heading(1, t.h1) +
     '<p class="lead">' + c.escape(t.lead) + '</p><div class="actions">' + c.button('download', lang === 'ru' ? 'Скачать DayZ Companion' : 'Download DayZ Companion') +
+    '<a class="review-demo-jump" href="#demo">' + (lang === 'ru' ? 'Посмотреть в действии ↓' : 'See it in action ↓') + '</a>' +
     '</div></div>' + (t.visual ? '<div class="hero-visual"><strong>' + c.escape(t.visual[0]) + '</strong>' + c.p(t.visual[1]) + '</div>' : '') + '</div></section>',
     section('capabilities', '<div class="capability-grid count-' + t.capabilities.length + (page.id === 'xam-map' ? ' map-capabilities' : '') + '" role="group" aria-label="' + c.escape(ui.capabilities) + '">' +
       t.capabilities.map(([title, description]) => '<article>' + c.heading(2,title) + c.p(description) + '</article>').join('') + '</div>', 'compact'),

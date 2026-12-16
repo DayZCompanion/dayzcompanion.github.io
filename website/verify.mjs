@@ -78,7 +78,7 @@ assert.equal(result.status, 0, result.stderr || result.stdout);
 for (const lang of languages) {
   const read = id => readFile(join(output, route(id, lang).slice(1) + 'index.html'), 'utf8');
   const [home, download, about, morse] = await Promise.all(['home', 'download', 'about', 'morse'].map(read));
-  assert(!home.includes(hypothetical + ' STABLE'), 'Home hero must not display the release label');
+  assert(home.includes('class="review-version">' + hypothetical + ' STABLE · Windows x64 · ZIP · 321'), 'Home hero must display metadata for the current STABLE ZIP');
   assert.equal(home.split(testRecord.zip).length - 1, 2, 'Both home download buttons use the current STABLE ZIP');
   assert.equal(home.split('data-release-version="' + hypothetical + '"').length - 1, 2);
   assert(!home.includes(current.zip), 'Home must not keep the previous ZIP URL');
