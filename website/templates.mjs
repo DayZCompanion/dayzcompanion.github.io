@@ -16,7 +16,11 @@ function home(ctx, c) {
     c.link('#donate', ui.support, 'hero-support-link', '<span class="heart" aria-hidden="true">&#9825;</span>') +
     '</div><figure class="hero-shot">' +
     c.image(shots[lang].home, t.shots.home, true) + '</figure></div></section>',
-    c.section('overview', '<article class="demo-video">' +
+    c.section('tools', '<div class="catalog-intro">' + c.heading(2, ui.tools) +
+      '<p id="hotkeys">' + c.rich(t.hotkeys[1]) + '</p></div>' + c.cards(tools, true) +
+      '<div id="download" class="catalog-download">' + c.callout(...t.download, '<div class="actions catalog-download-actions">' + downloadActions + '</div>') + '</div>', 'alt'),
+    c.section('preview', '<span id="screens"></span>' + c.demoCarousel(screenshots) +
+      '<article id="overview" class="demo-video">' +
       c.heading(2, lang === 'ru' ? '\u041f\u043e\u043b\u043d\u044b\u0439 \u043e\u0431\u0437\u043e\u0440 DayZ Companion' : 'DayZ Companion: full overview') +
       c.p(lang === 'ru' ? '\u0412\u0441\u0435 \u0434\u0435\u0432\u044f\u0442\u044c \u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u043e\u0432, \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438 \u0438 \u0440\u0430\u0431\u043e\u0442\u0430 \u0432 \u0438\u0433\u0440\u0435. 3:33.' : 'All nine tools, settings and real gameplay. 3:33. Russian narration and on-screen text.') +
       '<video controls playsinline preload="none" lang="ru" aria-label="' +
@@ -24,10 +28,6 @@ function home(ctx, c) {
       '" width="1920" height="1080" poster="' + asset(ctx.demo.videos.overview.poster) +
       '" src="' + asset(ctx.demo.videos.overview.file) + '"><a href="' + asset(ctx.demo.videos.overview.file) +
       '">' + c.escape(lang === 'ru' ? '\u041e\u0442\u043a\u0440\u044b\u0442\u044c \u0432\u0438\u0434\u0435\u043e' : 'Open video') + '</a></video></article>'),
-    c.section('tools', '<div class="catalog-intro">' + c.heading(2, ui.tools) +
-      '<p id="hotkeys">' + c.rich(t.hotkeys[1]) + '</p></div>' + c.cards(tools, true) +
-      '<div id="download" class="catalog-download">' + c.callout(...t.download, '<div class="actions catalog-download-actions">' + downloadActions + '</div>') + '</div>', 'alt'),
-    c.section('preview', '<span id="screens"></span>' + c.demoCarousel(screenshots)),
     '<span id="materials"></span>' + c.faq(t.faq),
     c.section('support', '<div class="community-grid">' +
       '<article id="donate" class="community-card donate">' + c.heading(2, t.donate[0]) + c.p(t.donate[1]) +
