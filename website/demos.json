@@ -615,6 +615,18 @@
       "sha256": "bf435363e85ddc73ac911a850145235a7d55842f1849bd93f54b2642f3642d07",
       "source": "DayZ-Companion_Codelock_Horizontal_v08_RU_2560x1440.mp4",
       "sourceSha256": "09b680cda9b22646e0bdd587ae807b4fc45e9944fd1c6972a7104f81b9a6c1cf"
+    },
+    "overview": {
+      "file": "overview-v07-20261217-ru.mp4",
+      "poster": "overview-v07-20261217-poster.webp",
+      "language": "ru",
+      "width": 1920,
+      "height": 1080,
+      "duration": 213.1,
+      "bytes": 77967647,
+      "sha256": "b732aca423ee5b9981566a12ef375ece8114137732998c143b9c0c11e78eaa4b",
+      "source": "DayZ-Companion_Complete_Overview_v07_RU_2560x1440_60fps.mp4",
+      "sourceSha256": "9050524dcc2e7c6a3cd8e88221c9a8a54297ff50ea8255a75feed2ff72aed8e1"
     }
   }
 }
